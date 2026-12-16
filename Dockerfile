@@ -20,6 +20,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         gd \
         opcache \
     && a2enmod rewrite headers \
+    && printf "error_reporting = E_ALL & ~E_DEPRECATED & ~E_USER_DEPRECATED\ndisplay_errors = Off\nmemory_limit = 256M\nupload_max_filesize = 32M\npost_max_size = 32M\n" > /usr/local/etc/php/conf.d/yii-prod.ini \
     && rm -rf /var/lib/apt/lists/*
 
 # Install Composer
