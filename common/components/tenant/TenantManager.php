@@ -79,13 +79,14 @@ class TenantManager extends Component implements BootstrapInterface
                 $password = Yii::$app->has('db') ? (string)Yii::$app->db->password : '';
             }
 
+            $sslMode = getenv('DB_SSLMODE') ?: '';
             $this->_centralDb = new \yii\db\Connection([
-                'dsn' => sprintf('pgsql:host=%s;port=%d;dbname=%s', $host, $port, $dbName),
+                'dsn' => sprintf('pgsql:host=%s;port=%d;dbname=%s%s', $host, $port, $dbName, $sslMode !== '' ? ';sslmode=' . $sslMode : ''),
                 'username' => $username,
                 'password' => (string)$password,
                 'charset' => 'utf8',
                 'attributes' => [
-                    \PDO::ATTR_TIMEOUT => 3,
+                    \PDO::ATTR_TIMEOUT => 10,
                 ],
             ]);
             $this->_centralDb->open();
@@ -292,7 +293,7 @@ class TenantManager extends Component implements BootstrapInterface
         if (preg_match('/\bdbname=([^;]+)(?:;|$)/', (string)$db->dsn, $matches)) {
             $currentDbName = $matches[1];
         }
-        if ($db->isActive && $currentDbName === $targetDbName) {
+        if ($currentDbName === $targetDbName) {
             return;
         }
 
