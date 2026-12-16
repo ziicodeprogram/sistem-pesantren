@@ -236,10 +236,11 @@ if ($user && $isWali) {
                 </li>
                 <li><hr class="dropdown-divider my-0"></li>
                 <li class="p-2">
-                    <?= Html::a('<i class="fas fa-sign-out-alt me-2 text-danger"></i> Keluar (Logout)', ['/site/logout'], [
-                        'data-method' => 'post',
-                        'class' => 'dropdown-item py-2 rounded fw-semibold text-danger'
-                    ]) ?>
+                    <?= Html::beginForm(['/site/logout'], 'post', ['class' => 'm-0']) ?>
+                        <?= Html::submitButton('<i class="fas fa-sign-out-alt me-2 text-danger"></i> Keluar (Logout)', [
+                            'class' => 'dropdown-item py-2 rounded fw-semibold text-danger border-0 bg-transparent w-100 text-start'
+                        ]) ?>
+                    <?= Html::endForm() ?>
                 </li>
             </ul>
         </div>

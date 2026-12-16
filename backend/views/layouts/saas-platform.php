@@ -217,10 +217,11 @@ $avatarUrl = 'https://ui-avatars.com/api/?name=' . urlencode($adminName) . '&bac
                         </li>
                         <li><hr class="dropdown-divider my-1"></li>
                         <li>
-                            <?= Html::a('<i class="fas fa-sign-out-alt text-danger me-2"></i> Keluar dari Console', ['/saas-auth/logout'], [
-                                'class' => 'dropdown-item py-2 text-danger fw-semibold',
-                                'data-method' => 'post',
-                            ]) ?>
+                            <?= Html::beginForm(['/saas-auth/logout'], 'post', ['class' => 'm-0']) ?>
+                                <?= Html::submitButton('<i class="fas fa-sign-out-alt text-danger me-2"></i> Keluar dari Console', [
+                                    'class' => 'dropdown-item py-2 text-danger fw-semibold border-0 bg-transparent w-100 text-start',
+                                ]) ?>
+                            <?= Html::endForm() ?>
                         </li>
                     </ul>
                 </div>
