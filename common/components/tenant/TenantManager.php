@@ -302,7 +302,8 @@ class TenantManager extends Component implements BootstrapInterface
 
         $host = $tenant->db_host ?: (getenv('DB_HOST') ?: '127.0.0.1');
         $port = (int)($tenant->db_port ?: (getenv('DB_PORT') ?: 5432));
-        $db->dsn = sprintf('pgsql:host=%s;port=%d;dbname=%s', $host, $port, $targetDbName);
+        $sslMode = getenv('DB_SSLMODE') ?: '';
+        $db->dsn = sprintf('pgsql:host=%s;port=%d;dbname=%s%s', $host, $port, $targetDbName, $sslMode !== '' ? ';sslmode=' . $sslMode : '');
         $db->username = $tenant->db_username ?: (getenv('DB_USER') ?: 'postgres');
         $db->password = $tenant->getDecryptedPassword();
         $db->charset = 'utf8';
