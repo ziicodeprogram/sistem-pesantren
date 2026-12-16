@@ -1,0 +1,43 @@
+# Exclude non-essential files from Vercel deployment
+.git
+.env
+.env.local
+.env.example
+.bowerrc
+.htaccess
+vendor/
+backups/
+docs/
+environments/
+file mentah data/
+runtime/
+scratch/
+vagrant/
+__pycache__/
+backend/runtime/
+frontend/runtime/
+console/runtime/
+backend/tests/
+frontend/tests/
+common/tests/
+
+# Exclude dumps, scripts, docs, spreadsheets, PDFs
+*.sql
+*.pdf
+*.xlsx
+*.csv
+*.bat
+*.py
+*.ps1
+*.md
+*.log
+docker-compose.yml
+Vagrantfile
+codeception.yml
+init
+presentasi.html
+index.html
+style.css
+requirements.php
+yii
+yii_test

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#042f1a">
+  <title>Sedang Offline — Pondok Pesantren Darul Hikmah Kyai Abdan</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #021e10 0%, #064024 55%, #042f1a 100%);
+      color: #f8fafc;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: rgba(255, 255, 255, 0.96);
+      color: #0f172a;
+      border-radius: 22px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      border: 2px solid rgba(245, 158, 11, 0.55);
+    }
+    .logo {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      margin: 0 auto 18px;
+      display: block;
+      box-shadow: 0 10px 25px rgba(4, 47, 26, 0.25);
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #042f1a;
+    }
+    p {
+      margin: 0 0 24px;
+      font-size: 0.94rem;
+      line-height: 1.6;
+      color: #475569;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+      color: #ffffff;
+      border: none;
+      border-radius: 999px;
+      padding: 12px 26px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(5, 150, 105, 0.3);
+    }
+    .btn:hover { filter: brightness(1.06); }
+    .sub {
+      margin-top: 18px;
+      font-size: 0.78rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img src="./icons/icon-192.png" alt="Logo Pondok Pesantren Darul Hikmah Kyai Abdan" class="logo">
+    <h1>Koneksi Internet Terputus</h1>
+    <p>Halaman ini memerlukan koneksi internet aktif untuk memuat informasi terbaru dari Pondok Pesantren Darul Hikmah Kyai Abdan. Silakan periksa jaringan Anda lalu coba muat ulang.</p>
+    <button type="button" class="btn" onclick="window.location.reload()">Muat Ulang Halaman</button>
+    <div class="sub">Pondok Pesantren Darul Hikmah Kyai Abdan &bull; Magelang</div>
+  </main>
+</body>
+</html>

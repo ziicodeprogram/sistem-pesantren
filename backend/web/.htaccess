@@ -1,0 +1,25 @@
+# Disable Directory Browsing
+Options -Indexes
+
+# Prevent access to hidden files
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Block test entrypoints
+<FilesMatch "^index-test\.php$">
+    Require all denied
+</FilesMatch>
+
+# PWA Manifest MIME type
+<IfModule mod_mime.c>
+    AddType application/manifest+json .webmanifest
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header unset X-Powered-By
+    Header always unset X-Powered-By
+    <FilesMatch "^(sw\.js|manifest\.webmanifest|favicon\.ico)$">
+        Header set Cache-Control "no-cache, must-revalidate"
+    </FilesMatch>
+</IfModule>

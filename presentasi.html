@@ -1,0 +1,2240 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentasi Eksekutif: SIAKAD & SIM Pesantren Terpadu Darul Hikmah</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Amiri:ital,wght@0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #087443;
+            --primary-dark: #064e3b;
+            --primary-light: #10b981;
+            --primary-subtle: rgba(8, 116, 67, 0.08);
+            --gold: #f59e0b;
+            --gold-light: #fef3c7;
+            --gold-dark: #b45309;
+            --dark: #0f172a;
+            --dark-card: #1e293b;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --border: #e2e8f0;
+            --danger: #ef4444;
+            --warning: #f59e0b;
+            --info: #0284c7;
+            --success: #10b981;
+            --purple: #8b5cf6;
+            --radius-lg: 20px;
+            --radius-md: 14px;
+            --radius-sm: 8px;
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 20px 35px -10px rgba(8, 116, 67, 0.15);
+            --transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: var(--bg-light);
+            color: var(--text-main);
+            overflow: hidden;
+            height: 100vh;
+            width: 100vw;
+            user-select: none;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        .brand-font {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        /* Top Progress Bar */
+        .progress-bar-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: rgba(8, 116, 67, 0.1);
+            z-index: 1000;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--gold), var(--primary-light), var(--primary));
+            transition: width 0.4s ease;
+        }
+
+        /* Header Navigation */
+        .pres-header {
+            position: fixed;
+            top: 6px;
+            left: 0;
+            width: 100%;
+            padding: 12px 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 990;
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+        }
+
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .brand-crest {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-size: 20px;
+            box-shadow: 0 4px 10px rgba(8, 116, 67, 0.25);
+            border: 1.5px solid var(--gold);
+            overflow: hidden;
+        }
+
+        .brand-title {
+            font-size: 17px;
+            font-weight: 800;
+            color: var(--primary-dark);
+            letter-spacing: 0.5px;
+            line-height: 1.1;
+        }
+
+        .brand-sub {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--gold-dark);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .header-controls {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-ctrl {
+            background: var(--white);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            padding: 7px 14px;
+            border-radius: 20px;
+            font-size: 12.5px;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-ctrl:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            transform: translateY(-1px);
+        }
+
+        .btn-ctrl.btn-primary {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: var(--white);
+        }
+
+        .btn-ctrl.btn-primary:hover {
+            background: var(--primary-dark);
+        }
+
+        /* Slide Deck Container */
+        .deck-container {
+            width: 100vw;
+            height: 100vh;
+            padding-top: 68px;
+            padding-bottom: 64px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slide {
+            position: absolute;
+            top: 68px;
+            left: 0;
+            width: 100%;
+            height: calc(100vh - 132px);
+            padding: 20px 48px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            pointer-events: none;
+            transform: scale(0.96) translateY(20px);
+            transition: var(--transition);
+            overflow-y: auto;
+        }
+
+        .slide.active {
+            opacity: 1;
+            pointer-events: all;
+            transform: scale(1) translateY(0);
+        }
+
+        .slide-content-wrapper {
+            max-width: 1340px;
+            width: 100%;
+            margin: auto;
+        }
+
+        /* Slide Typography */
+        .slide-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 13px;
+            border-radius: 30px;
+            font-size: 11.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 10px;
+            background: var(--primary-subtle);
+            color: var(--primary);
+            border: 1px solid rgba(8, 116, 67, 0.2);
+        }
+
+        .slide-tag.gold {
+            background: var(--gold-light);
+            color: var(--gold-dark);
+            border-color: rgba(245, 158, 11, 0.3);
+        }
+
+        .slide-tag.purple {
+            background: rgba(139, 92, 246, 0.1);
+            color: var(--purple);
+            border-color: rgba(139, 92, 246, 0.3);
+        }
+
+        .slide-title {
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--dark);
+            line-height: 1.2;
+            margin-bottom: 6px;
+        }
+
+        .slide-subtitle {
+            font-size: 15px;
+            color: var(--text-muted);
+            max-width: 880px;
+            line-height: 1.5;
+            margin-bottom: 22px;
+        }
+
+        /* Slide Cards & Grid */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+        }
+
+        .card-box {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-box:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(8, 116, 67, 0.3);
+        }
+
+        .card-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .icon-emerald {
+            background: var(--primary-subtle);
+            color: var(--primary);
+        }
+
+        .icon-gold {
+            background: var(--gold-light);
+            color: var(--gold-dark);
+        }
+
+        .icon-blue {
+            background: rgba(2, 132, 199, 0.1);
+            color: var(--info);
+        }
+
+        .icon-red {
+            background: rgba(239, 68, 68, 0.1);
+            color: var(--danger);
+        }
+
+        .icon-purple {
+            background: rgba(139, 92, 246, 0.1);
+            color: var(--purple);
+        }
+
+        .card-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 6px;
+        }
+
+        .card-desc {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.55;
+        }
+
+        .badge-pill {
+            display: inline-block;
+            padding: 3px 9px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+            background: #f1f5f9;
+            color: #475569;
+            margin-top: 8px;
+        }
+
+        .badge-pill.success {
+            background: #dcfce7;
+            color: #15803d;
+        }
+
+        .badge-pill.warning {
+            background: #fef3c7;
+            color: #b45309;
+        }
+
+        .badge-pill.danger {
+            background: #fee2e2;
+            color: #b91c1c;
+        }
+
+        .badge-pill.info {
+            background: #e0f2fe;
+            color: #0369a1;
+        }
+
+        .badge-pill.purple {
+            background: #f3e8ff;
+            color: #6b21a8;
+        }
+
+        /* Feature Bullet List */
+        .feature-list {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        .feature-list li {
+            font-size: 12.5px;
+            color: var(--dark);
+            margin-bottom: 6px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            line-height: 1.45;
+        }
+
+        .feature-list li i {
+            color: var(--primary);
+            margin-top: 3px;
+            font-size: 11px;
+            flex-shrink: 0;
+        }
+
+        /* Cover Slide Specifics */
+        .cover-wrapper {
+            text-align: center;
+            max-width: 980px;
+            margin: auto;
+        }
+
+        .arabic-bismillah {
+            font-family: 'Amiri', serif;
+            font-size: 32px;
+            color: var(--gold-dark);
+            margin-bottom: 10px;
+        }
+
+        .cover-hero-title {
+            font-size: 44px;
+            font-weight: 800;
+            color: var(--primary-dark);
+            line-height: 1.18;
+            margin-bottom: 14px;
+        }
+
+        .cover-hero-title span {
+            background: linear-gradient(120deg, var(--primary), var(--gold-dark));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .cover-badges {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+
+        .cover-badge-item {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 30px;
+            padding: 7px 15px;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: var(--dark);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        /* Stat Grid */
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .stat-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 16px 20px;
+            box-shadow: var(--shadow-sm);
+            text-align: left;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--primary);
+        }
+
+        .stat-card.gold::before {
+            background: var(--gold);
+        }
+
+        .stat-card.blue::before {
+            background: var(--info);
+        }
+
+        .stat-card.red::before {
+            background: var(--danger);
+        }
+
+        .stat-num {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--dark);
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Flow Diagram Container */
+        .workflow-box {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 16px;
+            margin-top: 14px;
+            gap: 10px;
+        }
+
+        .workflow-step {
+            flex: 1;
+            text-align: center;
+            padding: 10px;
+            border-radius: var(--radius-sm);
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            font-size: 13px;
+        }
+
+        .workflow-step.active {
+            background: var(--primary-subtle);
+            border-color: var(--primary);
+        }
+
+        .workflow-arrow {
+            color: var(--primary);
+            font-size: 16px;
+        }
+
+        /* RBAC Matrix Table Styling */
+        .table-rbac-container {
+            width: 100%;
+            max-height: 430px;
+            overflow-y: auto;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border);
+            background: var(--white);
+            box-shadow: var(--shadow-sm);
+            margin-top: 10px;
+        }
+
+        .table-rbac {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+            text-align: left;
+        }
+
+        .table-rbac th {
+            background: #064e3b;
+            color: #ffffff;
+            font-weight: 700;
+            padding: 10px 12px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            border-bottom: 2px solid var(--gold);
+            white-space: nowrap;
+        }
+
+        .table-rbac td {
+            padding: 9px 12px;
+            border-bottom: 1px solid #f1f5f9;
+            color: var(--text-main);
+            vertical-align: middle;
+        }
+
+        .table-rbac tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        .table-rbac tr:hover {
+            background: #f0fdf4;
+        }
+
+        .check-yes {
+            color: #10b981;
+            font-weight: 700;
+            font-size: 13px;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .check-no {
+            color: #cbd5e1;
+            font-size: 13px;
+        }
+
+        .check-part {
+            color: #f59e0b;
+            font-weight: 600;
+            font-size: 11px;
+        }
+
+        /* Role Filter Buttons */
+        .role-filters {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+
+        .role-btn {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 6px 14px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-main);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .role-btn.active,
+        .role-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+
+        /* Bottom Controls Bar */
+        .pres-footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 58px;
+            padding: 8px 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 990;
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(226, 232, 240, 0.8);
+        }
+
+        .slide-counter {
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--primary-dark);
+            background: var(--primary-subtle);
+            padding: 6px 14px;
+            border-radius: 20px;
+        }
+
+        .nav-btn-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-btn {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: var(--white);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .nav-btn:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: var(--white);
+            transform: scale(1.05);
+        }
+
+        /* Modal Overlay for Overview / Speaker Notes */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(8px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--transition);
+        }
+
+        .modal-overlay.open {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .modal-box {
+            background: var(--white);
+            width: 90%;
+            max-width: 980px;
+            max-height: 85vh;
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            overflow-y: auto;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 12px;
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+            color: var(--text-muted);
+        }
+
+        .overview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+            gap: 12px;
+        }
+
+        .overview-item {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 12px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 13px;
+        }
+
+        .overview-item:hover,
+        .overview-item.active {
+            border-color: var(--primary);
+            background: var(--primary-subtle);
+        }
+
+        .overview-num {
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+
+        /* Keybindings help floating pill */
+        .key-hint {
+            font-size: 12px;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        kbd {
+            background: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            padding: 2px 6px;
+            font-size: 11px;
+            font-family: monospace;
+            box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Print Style */
+        @media print {
+            body {
+                overflow: visible;
+                height: auto;
+            }
+
+            .pres-header,
+            .pres-footer,
+            .progress-bar-container {
+                display: none !important;
+            }
+
+            .deck-container {
+                padding: 0;
+                height: auto;
+            }
+
+            .slide {
+                position: relative;
+                top: 0;
+                height: 100vh;
+                page-break-after: always;
+                opacity: 1 !important;
+                transform: none !important;
+                display: flex !important;
+                padding: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar-container">
+        <div class="progress-bar-fill" id="progressBar"></div>
+    </div>
+
+    <!-- Top Header -->
+    <header class="pres-header">
+        <div class="header-brand">
+            <div class="brand-crest">
+                <i class="fas fa-mosque"></i>
+            </div>
+            <div>
+                <div class="brand-title">DARUL HIKMAH</div>
+                <div class="brand-sub">SIAKAD & SIM PESANTREN TERPADU</div>
+            </div>
+        </div>
+
+        <div class="header-controls">
+            <button class="btn-ctrl" onclick="toggleOverview()" title="Daftar Semua Slide (Koleksi)">
+                <i class="fas fa-th-large"></i> Overview
+            </button>
+            <button class="btn-ctrl" onclick="toggleNotes()" title="Lihat Catatan Presenter (Speaker Notes)">
+                <i class="fas fa-sticky-note"></i> Catatan
+            </button>
+            <button class="btn-ctrl" onclick="toggleFullscreen()" title="Layar Penuh (F11 / F)">
+                <i class="fas fa-expand"></i> Fullscreen
+            </button>
+            <button class="btn-ctrl btn-primary" onclick="window.print()" title="Cetak / Simpan ke PDF">
+                <i class="fas fa-print"></i> Ekspor PDF
+            </button>
+        </div>
+    </header>
+
+    <!-- Slide Deck Container -->
+    <main class="deck-container">
+
+        <!-- ========================================================
+             SLIDE 1: COVER
+             ======================================================== -->
+        <section class="slide active" data-title="Sampul & Visi Ekosistem">
+            <div class="slide-content-wrapper cover-wrapper">
+                <div class="arabic-bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+                <div class="slide-tag gold">
+                    <i class="fas fa-shield-alt"></i> Official Executive Presentation
+                </div>
+                <h1 class="cover-hero-title">
+                    Sistem Informasi Manajemen & SIAKAD Terpadu <span>Pesantren Modern</span>
+                </h1>
+                <p class="slide-subtitle" style="margin: 0 auto 24px;">
+                    Platform digital terpadu end-to-end yang menyatukan <strong>Pendidikan Formal (MTs & MA)</strong>,
+                    <strong>Kepesantrenan (Asrama, Kamtib & Kitab Kuning)</strong>, dan <strong>Finansial (Cashless,
+                        SPP, Payroll & Bank Mini)</strong>
+                    dalam satu arsitektur Multi-Tenant yang aman, cepat, dan transparan.
+                </p>
+
+                <div class="cover-badges">
+                    <div class="cover-badge-item">
+                        <i class="fas fa-users-cog text-success"></i> 14 Peran Pengguna (RBAC Terisolasi)
+                    </div>
+                    <div class="cover-badge-item">
+                        <i class="fas fa-network-wired text-primary"></i> Multi-Unit Formal & Diniyah
+                    </div>
+                    <div class="cover-badge-item">
+                        <i class="fas fa-map-marker-alt text-danger"></i> Geofencing GPS Guru (Radius 100m)
+                    </div>
+                    <div class="cover-badge-item">
+                        <i class="fas fa-wallet text-warning"></i> E-Money Santri & POS Kantin
+                    </div>
+                    <div class="cover-badge-item">
+                        <i class="fab fa-whatsapp text-success"></i> WhatsApp Reminder 1-Klik
+                    </div>
+                    <div class="cover-badge-item">
+                        <i class="fas fa-palette text-info"></i> CMS Frontend & Logo Dinamis
+                    </div>
+                </div>
+
+                <div style="display: flex; justify-content: center; gap: 14px;">
+                    <button class="btn-ctrl btn-primary"
+                        style="padding: 12px 28px; font-size: 15px; border-radius: 30px;" onclick="nextSlide()">
+                        Mulai Presentasi <i class="fas fa-arrow-right ms-2"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 2: LATAR BELAKANG & TANTANGAN
+             ======================================================== -->
+        <section class="slide" data-title="Latar Belakang & Masalah">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag">Pilar Fondasi</div>
+                <h2 class="slide-title">Mengapa SIM Pesantren Ini Dibangun?</h2>
+                <p class="slide-subtitle">
+                    Transformasi digital pengelolaan pesantren dari metode parsial konvensional menuju tata kelola
+                    modern yang presisi, transparan, dan akuntabel.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card-box">
+                        <div class="card-icon icon-red">
+                            <i class="fas fa-unlink"></i>
+                        </div>
+                        <h3 class="card-title">Fragmentasi Data Antar Unit</h3>
+                        <p class="card-desc">
+                            Sebelumnya, data santri di MTs, MA, dan Asrama Pondok berjalan sendiri-sendiri di lembar
+                            Excel terpisah. Memicu duplikasi data, selisih tagihan, dan ketiadaan riwayat santri
+                            tunggal.
+                        </p>
+                        <span class="badge-pill danger">Solusi: Single Identity Santri</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-gold">
+                            <i class="fas fa-money-bill-transfer"></i>
+                        </div>
+                        <h3 class="card-title">Resiko Keuangan & Uang Tunai</h3>
+                        <p class="card-desc">
+                            Santri membawa uang tunai rawan hilang atau dicuri di asrama. Jajan tanpa limit kontrol,
+                            penagihan SPP manual menyulitkan rekonsiliasi kas dan pelaporan kepada wali santri.
+                        </p>
+                        <span class="badge-pill warning">Solusi: Cashless E-Money & Bank Mini</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-emerald">
+                            <i class="fas fa-clock-rotate-left"></i>
+                        </div>
+                        <h3 class="card-title">Ketaatan Mengajar & Ketertiban</h3>
+                        <p class="card-desc">
+                            Sulit memantau kehadiran guru secara akurat, keterlambatan pengumpulan naskah ujian, serta
+                            santri izin pulang yang tidak terpantau waktu kembalinya ke pondok.
+                        </p>
+                        <span class="badge-pill success">Solusi: Geofence GPS & Kamtib Scanner</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 3: ARSITEKTUR & TEKNOLOGI
+             ======================================================== -->
+        <section class="slide" data-title="Arsitektur & Landasan Teknologi">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag gold">Engineering Architecture</div>
+                <h2 class="slide-title">Arsitektur Tangguh & Multi-Tenant Terisolasi</h2>
+                <p class="slide-subtitle">
+                    Dibangun di atas fondasi enterprise modern yang menjamin stabilitas, kecepatan respons tinggi, dan
+                    keamanan data antar lembaga.
+                </p>
+
+                <div class="stat-grid">
+                    <div class="stat-card">
+                        <div class="stat-num">PHP 8.2+</div>
+                        <div class="stat-label">Yii2 Advanced Framework</div>
+                    </div>
+                    <div class="stat-card gold">
+                        <div class="stat-num">PostgreSQL</div>
+                        <div class="stat-label">ACID Relational Database</div>
+                    </div>
+                    <div class="stat-card blue">
+                        <div class="stat-num">Geofencing</div>
+                        <div class="stat-label">Radius Presensi GPS 100m</div>
+                    </div>
+                    <div class="stat-card red">
+                        <div class="stat-num">Smart Barcode</div>
+                        <div class="stat-label">Multi-Purpose Santri Card</div>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="card-box">
+                        <div class="card-icon icon-emerald">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <h3 class="card-title">Multi-Tenant Strict Isolation</h3>
+                        <p class="card-desc">
+                            Setiap unit (MTs, MA, Madin) memiliki kewenangan data terisolasi secara otomatis berdasarkan
+                            <em>unit mapping</em>. Admin TU MTs tidak dapat melihat atau mengubah naskah soal / rapor
+                            MA, mencegah kebocoran soal dan konflik wewenang.
+                        </p>
+                    </div>
+                    <div class="card-box">
+                        <div class="card-icon icon-blue">
+                            <i class="fas fa-cloud-arrow-up"></i>
+                        </div>
+                        <h3 class="card-title">Dual Portal (Frontend CMS & Backend SIAKAD)</h3>
+                        <p class="card-desc">
+                            Portal publik untuk pendaftaran santri baru (PPDB Online), warta berita, dan profil lembaga
+                            tersinkronisasi mulus dengan Backend Manajemen Akademik, Keuangan Kasir, Pos Kamtib, dan
+                            Pengasuhan Pondok.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 4: PETA PENGGUNA SISTEM (14 ROLE USER)
+             ======================================================== -->
+        <section class="slide" data-title="Peta 14 Peran Pengguna (RBAC)">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag">User Access Control</div>
+                <h2 class="slide-title">Peta 14 Peran Pengguna (Role-Based Access)</h2>
+                <p class="slide-subtitle">
+                    Sistem dirancang khusus dengan 14 level peran pengguna yang dikelompokkan ke dalam 6 divisi
+                    operasional pesantren.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card-box" style="border-top: 4px solid var(--gold);">
+                        <h4 style="color: var(--gold-dark);"><i class="fas fa-crown me-2"></i>1. Divisi Eksekutif &
+                            Pimpinan</h4>
+                        <ul class="feature-list mt-2">
+                            <li><i class="fas fa-user-check"></i> <strong>Pengasuh / VIP:</strong> Dashboard analitik
+                                makro santri, KBM, & kas global.</li>
+                            <li><i class="fas fa-user-shield"></i> <strong>Super Admin:</strong> Otoritas penuh sistem,
+                                kelola akun, GPS, & database.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-box" style="border-top: 4px solid var(--info);">
+                        <h4 style="color: var(--info);"><i class="fas fa-school me-2"></i>2. Divisi Tata Usaha &
+                            Madrasah</h4>
+                        <ul class="feature-list mt-2">
+                            <li><i class="fas fa-id-card"></i> <strong>Admin Unit (TU MTs/MA):</strong> Akademik formal,
+                                rombel, soal, & rapor sekolah.</li>
+                            <li><i class="fas fa-mosque"></i> <strong>Admin Pondok / Madin:</strong> Santri mukim,
+                                kamar, kitab kuning, & izin pulang.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-box" style="border-top: 4px solid var(--primary);">
+                        <h4 style="color: var(--primary);"><i class="fas fa-wallet me-2"></i>3. Divisi Finansial & Kasir
+                        </h4>
+                        <ul class="feature-list mt-2">
+                            <li><i class="fas fa-vault"></i> <strong>Bendahara Pusat:</strong> Kas induk, approval
+                                proposal anggaran, & laporan neraca.</li>
+                            <li><i class="fas fa-receipt"></i> <strong>Bendahara Unit:</strong> Tagihan SPP bulanan
+                                santri & rekap jam guru ke payroll.</li>
+                            <li><i class="fas fa-cash-register"></i> <strong>Kasir Kantin & Bank Mini:</strong> POS
+                                cashless e-money kartu santri & tabungan.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-box" style="border-top: 4px solid var(--purple);">
+                        <h4 style="color: var(--purple);"><i class="fas fa-chalkboard-teacher me-2"></i>4. Divisi
+                            Pendidik & Pengasuhan</h4>
+                        <ul class="feature-list mt-2">
+                            <li><i class="fas fa-book-open"></i> <strong>Guru / Asatidz:</strong> Absen GPS live, modul
+                                ajar RPP, kumpul soal, & nilai mapel.</li>
+                            <li><i class="fas fa-user-tie"></i> <strong>Wali Kelas:</strong> Ruang wali kelas, leger
+                                nilai, catatan sikap, & cetak rapor.</li>
+                            <li><i class="fas fa-bed"></i> <strong>Petugas Asrama & Dapur:</strong> Absen sholat 5
+                                waktu, makan santri, & izin haid.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-box" style="border-top: 4px solid var(--danger);">
+                        <h4 style="color: var(--danger);"><i class="fas fa-shield-halved me-2"></i>5. Divisi Keamanan &
+                            Publikasi</h4>
+                        <ul class="feature-list mt-2">
+                            <li><i class="fas fa-barcode"></i> <strong>Petugas Kamtib:</strong> Scan barcode sambangan
+                                tamu, izin pulang, & takzir disiplin.</li>
+                            <li><i class="fas fa-globe"></i> <strong>Editor Web / Humas:</strong> Kelola tampilan
+                                frontend, warta berita, galeri, & logo.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-box" style="border-top: 4px solid #059669;">
+                        <h4 style="color: #059669;"><i class="fas fa-users me-2"></i>6. Stakeholder Eksternal</h4>
+                        <ul class="feature-list mt-2">
+                            <li><i class="fas fa-mobile-alt"></i> <strong>Wali Santri:</strong> Portal 24/7 pantau
+                                nilai, ngaji, sholat, saldo, & SPP.</li>
+                            <li><i class="fas fa-user-plus"></i> <strong>Calon Santri (PPDB):</strong> Formulir online,
+                                berkas digital, seleksi, & daftar ulang.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 5: MATRIKS HAK AKSES PENGGUNA TERPERINCI (TABEL RBAC)
+             ======================================================== -->
+        <section class="slide" data-title="Matriks Hak Akses RBAC Detail">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag gold">RBAC Matrix Table</div>
+                <h2 class="slide-title">Matriks Hak Akses 14 Pengguna vs Modul Sistem</h2>
+                <p class="slide-subtitle">
+                    Tabel kewenangan otorisasi ketat yang menjamin keamanan data dan segregasi tugas (Separation of
+                    Duties).
+                </p>
+
+                <div class="table-rbac-container">
+                    <table class="table-rbac">
+                        <thead>
+                            <tr>
+                                <th>Modul / Fitur Aplikasi</th>
+                                <th>Super Admin</th>
+                                <th>Pengasuh (VIP)</th>
+                                <th>Admin Unit TU</th>
+                                <th>Admin Pondok</th>
+                                <th>Bendahara Pusat</th>
+                                <th>Bendahara Unit</th>
+                                <th>Kasir Kantin</th>
+                                <th>Guru Pengampu</th>
+                                <th>Wali Kelas</th>
+                                <th>Petugas Kamtib</th>
+                                <th>Petugas Asrama</th>
+                                <th>Editor Web</th>
+                                <th>Wali Santri</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Executive Dashboard (Makro)</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-part">Unit</span></td>
+                                <td><span class="check-part">Pondok</span></td>
+                                <td><span class="check-part">Finansial</span></td>
+                                <td><span class="check-part">Unit</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Manajemen Santri & Mutasi Kelas</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Semua</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Unit</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Pondok</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-part">Kelas</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Jadwal KBM & Jam Pelajaran</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Unit</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ngaji</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-part">Jadwal</span></td>
+                                <td><span class="check-part">Jadwal</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Modul Ajar RPP & Silabus</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Review</span></td>
+                                <td><span class="check-part">Review</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Unggah</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Unggah</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Bank Soal Ujian & WhatsApp Reminder</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Verifikasi</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Kumpul</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Kumpul</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Input Nilai, Ekstra & Ruang Wali</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Monitoring</span></td>
+                                <td><span class="check-part">Madin</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Nilai Mapel</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ruang Wali</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Presensi Guru GPS Geofencing</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Rekap</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Rekap Unit</span></td>
+                                <td><span class="check-part">Rekap</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-part">Payroll</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Check-In</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Check-In</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Absen Jamaah, Ngaji, Makan & Haid</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Input</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Pos Kamtib, Izin Pulang & Takzir</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Izin</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-part">Catatan</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Scanner</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tagihan SPP & Kasir Pembayaran</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Rekap</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Tagih/Bayar</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>POS E-Money Kantin & Bank Mini</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Rekap</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Transaksi</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Slip Gaji & Payroll Pengajar</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-part">Read</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Approval</span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Hitung</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-part">Slip Sendiri</span></td>
+                                <td><span class="check-part">Slip Sendiri</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>CMS Frontend & Logo Pesantren</strong></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Ya</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Portal Monitoring Wali Santri</strong></td>
+                                <td><span class="check-part">Audit</span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-no"><i class="fas fa-minus"></i></span></td>
+                                <td><span class="check-yes"><i class="fas fa-check"></i> Full 24/7</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 6: RINCIAN HAK AKSES PER DIVISI & ROLE
+             ======================================================== -->
+        <section class="slide" data-title="Rincian Kewenangan Pengguna">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag">Wewenang & Tanggung Jawab</div>
+                <h2 class="slide-title">Rincian Hak Akses & Batasan Wewenang</h2>
+                <p class="slide-subtitle">
+                    Prinsip Least Privilege: Setiap pengguna hanya memiliki akses pada fitur yang relevan dengan tugas
+                    amanahnya.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card-box">
+                        <h4 style="font-size: 16px; font-weight: 700; color: var(--primary);"><i
+                                class="fas fa-user-shield me-2"></i>Super Admin</h4>
+                        <p class="card-desc"><strong>Kewenangan:</strong> Kendali penuh sistem multi-tenant, konfigurasi
+                            koordinat GPS Geofencing pesantren, reset password, backup database, aktivasi akun, dan
+                            upload Logo Resmi Pesantren.</p>
+                        <span class="badge-pill success">Akses Mutlak (Global)</span>
+                    </div>
+
+                    <div class="card-box">
+                        <h4 style="font-size: 16px; font-weight: 700; color: var(--info);"><i
+                                class="fas fa-school me-2"></i>Admin Unit (TU MTs / MA)</h4>
+                        <p class="card-desc"><strong>Kewenangan:</strong> Mengelola data santri unit, kenaikan kelas
+                            massal (Fast Class Promotion), pembagian rombel, verifikasi bank soal ujian unit, dan
+                            generate E-Rapor sekolah formal.</p>
+                        <span class="badge-pill info">Terisolasi Per Unit</span>
+                    </div>
+
+                    <div class="card-box">
+                        <h4 style="font-size: 16px; font-weight: 700; color: var(--gold-dark);"><i
+                                class="fas fa-vault me-2"></i>Bendahara Pusat</h4>
+                        <p class="card-desc"><strong>Kewenangan:</strong> Otorisasi kas induk pesantren, approval
+                            proposal belanja divisi, audit penerimaan SPP dari seluruh unit, pemantauan omzet kantin,
+                            dan laporan laba-rugi lembaga.</p>
+                        <span class="badge-pill warning">Otoritas Finansial Induk</span>
+                    </div>
+
+                    <div class="card-box">
+                        <h4 style="font-size: 16px; font-weight: 700; color: var(--dark);"><i
+                                class="fas fa-file-invoice-dollar me-2 text-success"></i>Bendahara Unit</h4>
+                        <p class="card-desc"><strong>Kewenangan:</strong> Setting tarif SPP dan biaya pendidikan unit,
+                            melayani pembayaran kasir santri, mengelola kas kecil unit, serta menghitung rekap KBM guru
+                            unit untuk payroll.</p>
+                        <span class="badge-pill success">Kas Operasional Unit</span>
+                    </div>
+
+                    <div class="card-box">
+                        <h4 style="font-size: 16px; font-weight: 700; color: var(--primary);"><i
+                                class="fas fa-chalkboard-teacher me-2"></i>Guru & Wali Kelas</h4>
+                        <p class="card-desc"><strong>Kewenangan:</strong> Absen masuk via GPS HP, mengunggah modul ajar,
+                            mengunggah naskah UTS/UAS, menginput nilai mapel. Khusus Wali Kelas dapat mereview rapor dan
+                            input catatan karakter.</p>
+                        <span class="badge-pill success">Pendidik & Evaluator</span>
+                    </div>
+
+                    <div class="card-box">
+                        <h4 style="font-size: 16px; font-weight: 700; color: var(--danger);"><i
+                                class="fas fa-shield-halved me-2"></i>Petugas Kamtib & Asrama</h4>
+                        <p class="card-desc"><strong>Kewenangan:</strong> Scan barcode sambangan tamu wali, perizinan
+                            santri pulang dan alarm telat kembali, buku takzir pelanggaran santri, serta absensi sholat
+                            berjamaah & makan dapur.</p>
+                        <span class="badge-pill danger">Disiplin & Keamanan</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 7: PILAR 1 - PPDB ONLINE, CMS WEB & LOGO RESMI
+             ======================================================== -->
+        <section class="slide" data-title="Pilar 1: PPDB & Website Publik">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag">Pilar Fungsional 01</div>
+                <h2 class="slide-title">Portal Publik, Seleksi PPDB & Kustomisasi Logo</h2>
+                <p class="slide-subtitle">
+                    Pintu gerbang publik digital dengan integrasi CMS, pendaftaran online seluruh jenjang, dan identitas
+                    pesantren yang dinamis.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card-box">
+                        <div class="card-icon icon-emerald">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3 class="card-title">Website Publik & Profil Lembaga</h3>
+                        <p class="card-desc">
+                            Desain modern berstandar estetika tinggi (Islamic Emerald & Gold), menampilkan visi misi,
+                            profil pengasuh, fasilitas asrama, program tahfidz & kitab kuning, serta kalender warta
+                            berita pesantren.
+                        </p>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-gold">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="card-title">Kustomisasi Logo & Identitas (Baru)</h3>
+                        <p class="card-desc">
+                            Superadmin dapat mengunggah Logo Resmi Pesantren dari CMS / Profil. Logo otomatis terpasang
+                            dinamis di <strong>Navbar Frontend</strong>, <strong>Side Mobile Menu</strong>,
+                            <strong>Footer</strong>, <strong>Sidebar SIAKAD</strong> (kiri atas), dan <strong>Halaman
+                                Login</strong>.
+                        </p>
+                        <span class="badge-pill warning">Dinamis & Multi-Platform</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-blue">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <h3 class="card-title">Sistem Seleksi PPDB Multi-Step</h3>
+                        <p class="card-desc">
+                            Calon santri mengisi formulir pendaftaran, memilih unit target (MTs/MA/Madin), dan
+                            mengunggah berkas digital (KK, Akta). Panitia memverifikasi berkas, mengumumkan kelulusan,
+                            dan melakukan daftar ulang otomatis menjadi santri aktif.
+                        </p>
+                        <span class="badge-pill info">Paperless Registration</span>
+                    </div>
+                </div>
+
+                <div class="workflow-box">
+                    <div class="workflow-step active"><strong>1. Daftar Online</strong><br><small>Isi Biodata & Upload
+                            Berkas</small></div>
+                    <div class="workflow-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="workflow-step"><strong>2. Verifikasi Panitia</strong><br><small>Validasi Berkas & Ujian
+                            Seleksi</small></div>
+                    <div class="workflow-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="workflow-step"><strong>3. Pengumuman Kelulusan</strong><br><small>Notifikasi Status
+                            Kelulusan</small></div>
+                    <div class="workflow-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="workflow-step"><strong>4. Daftar Ulang & Generate NIS</strong><br><small>Otomatis Jadi
+                            Santri Aktif SIAKAD</small></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 8: PILAR 2 - DATA MASTER & SMART ID BARCODE
+             ======================================================== -->
+        <section class="slide" data-title="Pilar 2: Data Master & Smart ID">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag gold">Pilar Fungsional 02</div>
+                <h2 class="slide-title">Data Master Santri, Rombel & Smart ID Barcode</h2>
+                <p class="slide-subtitle">
+                    Pengelolaan identitas tunggal santri yang komprehensif, mutasi rombel cepat, hingga kartu pintar
+                    multifungsi.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card-box">
+                        <div class="card-icon icon-emerald">
+                            <i class="fas fa-id-card"></i>
+                        </div>
+                        <h3 class="card-title">Kartu Santri Smart Barcode / QR</h3>
+                        <p class="card-desc">
+                            Setiap santri memiliki kartu identitas digital dengan barcode/QR unik berstandar
+                            internasional. Multi-fungsi: kartu presensi KBM kelas, izin sambangan tamu di pos kamtib,
+                            absensi sholat, dan alat bayar cashless di kantin.
+                        </p>
+                        <span class="badge-pill success">All-In-One Identity</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-blue">
+                            <i class="fas fa-arrow-up-right-dots"></i>
+                        </div>
+                        <h3 class="card-title">Fast Class Promotion (Kenaikan Cepat)</h3>
+                        <p class="card-desc">
+                            Fitur kenaikan kelas massal: memindahkan seluruh santri dari satu tingkat ke tingkat
+                            berikutnya atau rombel baru hanya dalam 1 klik tanpa perlu input ulang biodata, memangkas
+                            waktu kerja TU hingga 95%.
+                        </p>
+                        <span class="badge-pill info">Otomasi Rombel</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-purple">
+                            <i class="fas fa-bed"></i>
+                        </div>
+                        <h3 class="card-title">Manajemen Kamar Asrama Pondok</h3>
+                        <p class="card-desc">
+                            Pemetaan gedung asrama, kapasitas tempat tidur, pemilihan ketua kamar santri, kontrol
+                            kebersihan, serta monitoring status santri (berada di asrama vs sedang izin pulang ke
+                            rumah).
+                        </p>
+                        <span class="badge-pill purple">Manajemen Hunian</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 9: PILAR 3 - KBM, MODUL AJAR & BANK SOAL UJIAN
+             ======================================================== -->
+        <section class="slide" data-title="Pilar 3: KBM & Bank Soal Ujian">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag">Pilar Fungsional 03</div>
+                <h2 class="slide-title">KBM, Modul Ajar RPP & Bank Soal Ujian</h2>
+                <p class="slide-subtitle">
+                    Transformasi kurikulum: penyimpanan RPP modul ajar digital, bank naskah ujian terverifikasi, dan
+                    monitoring ketaatan pengumpulan soal.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card-box">
+                        <div class="card-icon icon-emerald">
+                            <i class="fas fa-book-bookmark"></i>
+                        </div>
+                        <h3 class="card-title">Repositori Modul Ajar (RPP Digital)</h3>
+                        <p class="card-desc">
+                            Guru mengunggah silabus, modul ajar kurikulum, materi ajar, dan LKPD per mata pelajaran.
+                            Arsip tersimpan rapi dan dapat disupervisi oleh kepala madrasah sewaktu-waktu secara
+                            digital.
+                        </p>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-red">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h3 class="card-title">Monitoring Ketaatan Soal Ujian</h3>
+                        <p class="card-desc">
+                            Dashboard kurikulum mendeteksi secara real-time guru mana saja yang sudah atau belum
+                            mengumpulkan naskah soal UTS/UAS. Dilengkapi <strong>Tombol Ingatkan via WhatsApp</strong>
+                            sekali klik langsung ke nomor HP guru terkait.
+                        </p>
+                        <span class="badge-pill danger">WhatsApp Reminder 1-Klik</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-gold">
+                            <i class="fas fa-file-circle-check"></i>
+                        </div>
+                        <h3 class="card-title">Bank Naskah Soal & Live PDF Review</h3>
+                        <p class="card-desc">
+                            Naskah soal dan kunci jawaban ditinjau oleh tim kurikulum dengan live preview PDF langsung
+                            di layar sistem. Status persetujuan: <em>Disetujui</em>, <em>Perlu Revisi</em>, atau
+                            <em>Menunggu</em>, menjamin kerahasiaan ujian.
+                        </p>
+                        <span class="badge-pill success">Kerahasiaan Terjamin</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 10: PILAR 4 - PENILAIAN, EKSTRA & RUANG WALI KELAS
+             ======================================================== -->
+        <section class="slide" data-title="Pilar 4: Penilaian & Ruang Wali Kelas">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag gold">Pilar Fungsional 04</div>
+                <h2 class="slide-title">Penilaian Akademik, Ekstrakurikuler & E-Rapor</h2>
+                <p class="slide-subtitle">
+                    Pengolahan nilai terintegrasi dari guru pengampu, pembina ekstrakurikuler, hingga Ruang Wali Kelas
+                    untuk cetak E-Rapor siap bagikan.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card-box">
+                        <div class="card-icon icon-emerald">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3 class="card-title">Input Nilai Harian & Ujian</h3>
+                        <p class="card-desc">
+                            Guru pengampu mata pelajaran menginput nilai tugas, kuis, UTS, dan UAS secara terstruktur.
+                            Nilai akhir dihitung otomatis berdasarkan pembobotan kurikulum yang berlaku.
+                        </p>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-purple">
+                            <i class="fas fa-campground"></i>
+                        </div>
+                        <h3 class="card-title">Nilai Ekstrakurikuler Pesantren</h3>
+                        <p class="card-desc">
+                            Modul penilaian kegiatan pengembangan santri: Pramuka, Pencak Silat Pagar Nusa, Qiro'ah /
+                            Tilawah, Khitobah/Muhadharah 3 Bahasa, dan Hadroh/Rebana.
+                        </p>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-blue">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <h3 class="card-title">Ruang Khusus Wali Kelas</h3>
+                        <p class="card-desc">
+                            Wali kelas memiliki ruang kerja khusus untuk mereview leger nilai seluruh mapel kelasnya,
+                            menginput catatan kepribadian/akhlak santri, absensi kehadiran rapor, dan mencetak E-Rapor
+                            resmi.
+                        </p>
+                        <span class="badge-pill info">Otoritas Wali Kelas</span>
+                    </div>
+                </div>
+
+                <div class="workflow-box">
+                    <div class="workflow-step active"><strong>1. Input Nilai Guru</strong><br><small>Tugas, UTS & UAS
+                            Mapel</small></div>
+                    <div class="workflow-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="workflow-step"><strong>2. Nilai Ekstrakurikuler</strong><br><small>Silat, Pramuka,
+                            Qiro'ah</small></div>
+                    <div class="workflow-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="workflow-step"><strong>3. Ruang Wali Kelas</strong><br><small>Review Leger, Sikap &
+                            Rangking</small></div>
+                    <div class="workflow-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="workflow-step"><strong>4. Cetak E-Rapor Digital</strong><br><small>Format Resmi Formal &
+                            Madin</small></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 11: PILAR 5 - PRESENSI GEOFENCING & IBADAH ASRAMA
+             ======================================================== -->
+        <section class="slide" data-title="Pilar 5: Presensi Cerdas Multi-Metode">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag">Pilar Fungsional 05</div>
+                <h2 class="slide-title">Presensi Cerdas GPS Geofencing & Absensi Ibadah</h2>
+                <p class="slide-subtitle">
+                    Kombinasi teknologi GPS radar kehadiran guru anti-titip absen, scanner santri di kelas, hingga
+                    pencatatan ibadah dan gizi dapur santri.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card-box">
+                        <div class="card-icon icon-emerald">
+                            <i class="fas fa-map-location-dot"></i>
+                        </div>
+                        <h3 class="card-title">Presensi Guru Berbasis GPS</h3>
+                        <p class="card-desc">
+                            Guru check-in & check-out melalui smartphone masing-masing. Sistem memvalidasi radius jarak
+                            koordinat terhadap titik pusat pesantren (radius 100 meter). Menolak pemalsuan lokasi
+                            (*Anti-Fake GPS*).
+                        </p>
+                        <span class="badge-pill success">Geofencing Radar 100m</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-blue">
+                            <i class="fas fa-person-praying"></i>
+                        </div>
+                        <h3 class="card-title">Absensi Sholat Jamaah & Pengajian</h3>
+                        <p class="card-desc">
+                            Pencatatan kehadiran santri pada Sholat Subuh, Ashar, Maghrib, Isya' berjamaah dan pengajian
+                            kitab kuning sorogan/bandongan, mendeteksi santri yang melalaikan ibadah secara dini.
+                        </p>
+                        <span class="badge-pill info">Disiplin Spiritual</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-purple">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3 class="card-title">Absensi Makan Dapur & Izin Haid</h3>
+                        <p class="card-desc">
+                            Petugas Dapur mencatat jatah makan santri pagi/siang/malam agar logistik terdistribusi adil.
+                            Fitur <strong>Izin Haid</strong> santriwati mencatat udzur syar'i agar otomatis tidak
+                            dihitung alpa dalam sholat berjamaah.
+                        </p>
+                        <span class="badge-pill purple">Dapur & Udzur Syar'i</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 12: PILAR 6 - KAMTIB, IZIN PULANG & DISIPLIN TAKZIR
+             ======================================================== -->
+        <section class="slide" data-title="Pilar 6: Keamanan & Disiplin Kamtib">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag gold">Pilar Fungsional 06</div>
+                <h2 class="slide-title">Pos Keamanan (Kamtib), Izin Pulang & Buku Takzir</h2>
+                <p class="slide-subtitle">
+                    Pengawasan ketat di gerbang pos kamtib: scanner penjengukan wali, izin keluar/pulang santri, dan
+                    radar deteksi santri bolos.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card-box">
+                        <div class="card-icon icon-emerald">
+                            <i class="fas fa-barcode"></i>
+                        </div>
+                        <h3 class="card-title">Scanner Penjengukan (Sambangan)</h3>
+                        <p class="card-desc">
+                            Wali santri yang berkunjung di-scan tiket sambangannya di pos kamtib. Petugas langsung
+                            mengetahui data santri yang dikunjungi dan mencatat waktu temu secara tertib tanpa buku tamu
+                            kertas yang tercecer.
+                        </p>
+                        <span class="badge-pill success">Buku Tamu Digital</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-gold">
+                            <i class="fas fa-door-open"></i>
+                        </div>
+                        <h3 class="card-title">Izin Pulang & Deteksi Terlambat</h3>
+                        <p class="card-desc">
+                            Pencatatan santri izin pulang (sakit, keluarga, libur pondok). Sistem menandai status
+                            <strong>Santri Sedang di Rumah</strong> dan menyalakan alarm peringatan otomatis jika ada
+                            <strong>Santri Terlambat Kembali</strong> ke asrama.
+                        </p>
+                        <span class="badge-pill warning">Auto-Alarm Keterlambatan</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-red">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                        <h3 class="card-title">Buku Pelanggaran & Radar Bolos 7 Hari</h3>
+                        <p class="card-desc">
+                            Pencatatan pelanggaran santri berdasarkan akumulasi poin takzir (Ringan, Sedang, Berat).
+                            Algoritma <strong>Radar Bolos 7 Hari</strong> otomatis mendeteksi santri yang tidak hadir
+                            mengaji/sekolah secara berturut-turut.
+                        </p>
+                        <span class="badge-pill danger">Penegakan Disiplin Terukur</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 13: PILAR 7 - FINANSIAL, CASHLESS E-MONEY & KANTIN
+             ======================================================== -->
+        <section class="slide" data-title="Pilar 7: Finansial, E-Money & Bank Mini">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag">Pilar Fungsional 07</div>
+                <h2 class="slide-title">Keuangan Terpadu, Cashless E-Money & Bank Mini</h2>
+                <p class="slide-subtitle">
+                    Sirkulasi dana pesantren akuntabel: pembayaran SPP, pembelanjaan non-tunai di kantin koperasi, dan
+                    tabungan santri.
+                </p>
+
+                <div class="grid-4">
+                    <div class="card-box">
+                        <div class="card-icon icon-emerald">
+                            <i class="fas fa-receipt"></i>
+                        </div>
+                        <h4 class="card-title">Tagihan SPP & Iuran</h4>
+                        <p class="card-desc">Generate tagihan bulanan otomatis per kelas. Kuitansi pembayaran instan &
+                            mutasi histori pelunasan.</p>
+                        <span class="badge-pill success">Auto Billing</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-gold">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <h4 class="card-title">E-Money POS Kantin</h4>
+                        <p class="card-desc">Belanja santri via scan kartu digital. Saldo otomatis terpotong, tanpa uang
+                            tunai, bebas risiko kecurian.</p>
+                        <span class="badge-pill warning">Cashless Pondok</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-blue">
+                            <i class="fas fa-building-columns"></i>
+                        </div>
+                        <h4 class="card-title">Bank Mini Santri</h4>
+                        <p class="card-desc">Tabungan saku santri: orang tua top-up saldo via transfer, santri tarik
+                            tunai terbatas sesuai jadwal pengasuhan.</p>
+                        <span class="badge-pill info">Tabungan Santri</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-purple">
+                            <i class="fas fa-file-invoice"></i>
+                        </div>
+                        <h4 class="card-title">Approval Proposal Anggaran</h4>
+                        <p class="card-desc">Pengajuan proposal belanja divisi (logistik, sarpras) ke Bendahara Pusat
+                            secara paperless dan transparan.</p>
+                        <span class="badge-pill purple">Paperless Budget</span>
+                    </div>
+                </div>
+
+                <div class="card-box"
+                    style="margin-top: 14px; background: linear-gradient(135deg, #ffffff, #f0fdf4); border-color: rgba(8, 116, 67, 0.2);">
+                    <div style="display: flex; align-items: center; justify-content: space-between;">
+                        <div>
+                            <h4 style="font-weight: 700; color: var(--primary); margin-bottom: 3px;">
+                                <i class="fas fa-chart-pie me-2"></i>Laporan Keuangan Konsolidasi (Pusat & Seluruh Unit)
+                            </h4>
+                            <p class="card-desc" style="margin-bottom: 0;">
+                                Rekonsiliasi kas masuk (SPP, BOS, Infaq) dan kas keluar operasional per unit maupun
+                                global pesantren secara real-time.
+                            </p>
+                        </div>
+                        <span class="badge-pill success" style="padding: 6px 14px; font-size: 12px;">Transparansi Kas
+                            100%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 14: PILAR 8 - PAYROLL & PENGGAJIAN GURU
+             ======================================================== -->
+        <section class="slide" data-title="Pilar 8: Penggajian Guru & HR">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag gold">Pilar Fungsional 08</div>
+                <h2 class="slide-title">Penggajian Guru (Payroll HR) Berbasis Presensi KBM</h2>
+                <p class="slide-subtitle">
+                    Integrasi otomatis antara jam riil mengajar asatidz di kelas dengan kalkulasi honor bulanan yang
+                    adil dan transparan.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card-box">
+                        <div class="card-icon icon-emerald">
+                            <i class="fas fa-clock-rotate-left"></i>
+                        </div>
+                        <h3 class="card-title">Sinkronisasi Riil Kehadiran Mengajar</h3>
+                        <p class="card-desc">
+                            Sistem secara cerdas merekap jam KBM aktual guru dari modul absensi mengajar. Guru yang
+                            tidak hadir atau digantikan otomatis tercatat, mencegah ketidaksesuaian jam mengajar.
+                        </p>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-gold">
+                            <i class="fas fa-money-check-dollar"></i>
+                        </div>
+                        <h3 class="card-title">Kalkulasi Multi-Komponen Honor</h3>
+                        <p class="card-desc">
+                            Perhitungan gaji mencakup: Gaji Pokok, Tunjangan Tugas Tambahan (Wali Kelas, Pembina
+                            Asrama), Honor Per Jam Pelajaran, Insentif Kehadiran, serta Potongan Kas/Iuran.
+                        </p>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-blue">
+                            <i class="fas fa-file-invoice"></i>
+                        </div>
+                        <h3 class="card-title">Slip Gaji Digital Transparan</h3>
+                        <p class="card-desc">
+                            Setiap ustadz/ustadzah dapat melihat rincian slip gaji bulanannya secara privat di dashboard
+                            masing-masing atau dicetak dalam format slip resmi ber-barcode oleh Bendahara Unit.
+                        </p>
+                        <span class="badge-pill info">Akuntabel & Adil</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 15: PILAR 9 - PORTAL TRANSPARANSI WALI SANTRI
+             ======================================================== -->
+        <section class="slide" data-title="Pilar 9: Portal Transparansi Wali">
+            <div class="slide-content-wrapper">
+                <div class="slide-tag">Pilar Fungsional 09</div>
+                <h2 class="slide-title">Portal Wali Santri: Ketenangan di Tangan Orang Tua</h2>
+                <p class="slide-subtitle">
+                    Akses 24/7 untuk orang tua/wali santri memantau perkembangan anak dari mana saja melalui smartphone.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card-box">
+                        <div class="card-icon icon-emerald">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="card-title">Monitoring Prestasi & Nilai Rapor</h3>
+                        <p class="card-desc">
+                            Orang tua dapat melihat capaian nilai tugas harian, ujian semester, nilai ekstrakurikuler,
+                            dan riwayat rapor semester anak secara live tanpa menunggu kiriman pos.
+                        </p>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-blue">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <h3 class="card-title">Pantau Kehadiran Sholat & Ngaji</h3>
+                        <p class="card-desc">
+                            Orang tua dapat mengecek kepatuhan sholat berjamaah anak di masjid asrama dan keaktifan
+                            mengaji kitab kuning, menciptakan rasa tenang bagi keluarga di rumah.
+                        </p>
+                        <span class="badge-pill info">Monitoring Spiritual</span>
+                    </div>
+
+                    <div class="card-box">
+                        <div class="card-icon icon-gold">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h3 class="card-title">Pantau Uang Saku & Bayar Tagihan</h3>
+                        <p class="card-desc">
+                            Melihat sisa saldo uang saku santri di kantin pesantren, riwayat transaksi jajan, riwayat
+                            izin pulang, serta konfirmasi pembayaran tagihan SPP sekolah dan pondok.
+                        </p>
+                        <span class="badge-pill warning">Finansial Terkontrol</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SLIDE 16: KOMPARASI & KESIMPULAN PENUTUP
+             ======================================================== -->
+        <section class="slide" data-title="Komparasi & Kesimpulan Penutup">
+            <div class="slide-content-wrapper" style="text-align: center; max-width: 960px; margin: auto;">
+                <div class="slide-tag gold">Diferensiasi & Dampak</div>
+                <h2 class="slide-title" style="font-size: 36px;">Mengapa Sistem Ini Unggul Dibanding Aplikasi Biasa?
+                </h2>
+                <p class="slide-subtitle" style="margin: 0 auto 20px;">
+                    Aplikasi sekolah umum di pasaran hanya menangani kelas formal, sedangkan SIM Pesantren Darul Hikmah
+                    menyatukan seluruh dimensi kehidupan santri.
+                </p>
+
+                <div class="grid-2" style="text-align: left; margin-bottom: 22px;">
+                    <div class="card-box" style="border-left: 4px solid var(--danger);">
+                        <h4 style="color: var(--danger); font-size: 16px; margin-bottom: 8px;">
+                            <i class="fas fa-times-circle me-2"></i>Software Sekolah Konvensional
+                        </h4>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-times text-danger"></i> Hanya modul akademik sekolah, tanpa modul
+                                asrama pondok.</li>
+                            <li><i class="fas fa-times text-danger"></i> Tidak ada manajemen kamar, absensi sholat, &
+                                izin haid.</li>
+                            <li><i class="fas fa-times text-danger"></i> Absensi guru manual / fingerprint tanpa
+                                validasi koordinat GPS.</li>
+                            <li><i class="fas fa-times text-danger"></i> Tidak ada fitur e-money santri cashless di
+                                kantin pondok.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-box" style="border-left: 4px solid var(--primary); background: #f0fdf4;">
+                        <h4 style="color: var(--primary); font-size: 16px; margin-bottom: 8px;">
+                            <i class="fas fa-check-circle me-2"></i>SIAKAD & SIM Pesantren Terpadu
+                        </h4>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check text-success"></i> Penyatuan Tri-Pilar: Formal + Asrama Pondok +
+                                Finansial.</li>
+                            <li><i class="fas fa-check text-success"></i> Multi-Tenant Strict: Data MTs, MA, & Pondok
+                                terisolasi otomatis.</li>
+                            <li><i class="fas fa-check text-success"></i> Geofencing GPS Guru: Validasi radius presensi
+                                anti titip absen.</li>
+                            <li><i class="fas fa-check text-success"></i> Cashless E-Money & POS Kantin: Belanja aman
+                                dengan kartu santri.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div
+                    style="background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 18px 24px; box-shadow: var(--shadow-sm); display: inline-block;">
+                    <div class="arabic-bismillah" style="font-size: 24px; margin-bottom: 4px;">والحمد لله رب العالمين
+                    </div>
+                    <h3 style="font-weight: 800; color: var(--primary-dark); margin-bottom: 4px; font-size: 20px;">
+                        Terima Kasih • Sesi Tanya Jawab (Q&A)</h3>
+                    <p class="card-desc" style="font-size: 13px;">Sistem Informasi Manajemen & SIAKAD Terpadu Pondok
+                        Pesantren Darul Hikmah Kyai Abdan</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Bottom Controls & Counter -->
+    <footer class="pres-footer">
+        <div class="slide-counter">
+            Slide <span id="currentSlideNum">1</span> / <span id="totalSlideNum">16</span>: <strong
+                id="currentSlideTitle" style="color: var(--dark);">Sampul</strong>
+        </div>
+
+        <div class="key-hint d-none d-md-flex">
+            <span>Navigasi: <kbd>←</kbd> <kbd>→</kbd> atau <kbd>Spasi</kbd></span>
+            <span>Fullscreen: <kbd>F</kbd></span>
+            <span>Overview: <kbd>O</kbd></span>
+            <span>Catatan: <kbd>C</kbd></span>
+        </div>
+
+        <div class="nav-btn-group">
+            <button class="nav-btn" onclick="prevSlide()" title="Slide Sebelumnya (Panah Kiri)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="nav-btn" onclick="nextSlide()" title="Slide Selanjutnya (Panah Kanan / Spasi)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </footer>
+
+    <!-- Overview Modal -->
+    <div class="modal-overlay" id="overviewModal" onclick="closeModalOnOutside(event, 'overviewModal')">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 style="font-weight: 700; color: var(--primary-dark);"><i class="fas fa-th-large me-2"></i>Daftar
+                    Seluruh Slide Presentasi (16 Slide)</h3>
+                <button class="modal-close" onclick="toggleOverview()"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="overview-grid" id="overviewGrid"></div>
+        </div>
+    </div>
+
+    <!-- Speaker Notes Modal -->
+    <div class="modal-overlay" id="notesModal" onclick="closeModalOnOutside(event, 'notesModal')">
+        <div class="modal-box" style="max-width: 760px;">
+            <div class="modal-header">
+                <h3 style="font-weight: 700; color: var(--gold-dark);"><i class="fas fa-sticky-note me-2"></i>Catatan
+                    Presenter (Speaker Notes)</h3>
+                <button class="modal-close" onclick="toggleNotes()"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="speakerNotesContent" style="font-size: 14.5px; line-height: 1.7; color: var(--text-main);"></div>
+        </div>
+    </div>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const progressBar = document.getElementById('progressBar');
+        const currentSlideNum = document.getElementById('currentSlideNum');
+        const totalSlideNum = document.getElementById('totalSlideNum');
+        const currentSlideTitle = document.getElementById('currentSlideTitle');
+        const overviewGrid = document.getElementById('overviewGrid');
+        const speakerNotesContent = document.getElementById('speakerNotesContent');
+
+        let currentIndex = 0;
+        const total = slides.length;
+        totalSlideNum.textContent = total;
+
+        // Speaker Notes Lengkap per 16 Slide
+        const speakerNotes = [
+            // Slide 1
+            "Buka presentasi dengan salam dan bismillah. Sampaikan bahwa SIM Pesantren Darul Hikmah adalah mahakarya platform digital modern yang menyatukan 3 pilar: Pendidikan Formal (Sekolah), Kepesantrenan (Asrama/Kamtib/Kitab Kuning), dan Finansial (Cashless/Payroll/SPP) dalam satu arsitektur Multi-Tenant yang aman dan terpadu.",
+            // Slide 2
+            "Tegaskan 3 masalah krusial di pesantren konvensional: pencatatan santri yang terfragmentasi antar madrasah dan asrama, resiko keamanan uang tunai santri yang rawan hilang/dicuri, serta susahnya memantau kedisiplinan guru dan perizinan santri. Jelaskan bahwa SIM Pesantren ini hadir sebagai solusi tuntas.",
+            // Slide 3
+            "Terangkan keunggulan arsitektur teknis: Menggunakan PHP 8.2+, Yii2 Advanced Framework, PostgreSQL ACID, Geofencing GPS Geolocation, serta Multi-Tenant Strict Isolation yang memisahkan otoritas data MTs, MA, dan Madin agar tidak ada kebocoran soal atau tumpang tindih data.",
+            // Slide 4
+            "Uraikan pembagian 14 peran pengguna (RBAC). Jelaskan bahwa sistem mengelompokkan pengguna ke dalam 6 divisi: Pimpinan Eksekutif, Tata Usaha Madrasah, Finansial & Kasir, Pendidik & Pengasuhan, Keamanan Kamtib & Humas, serta Stakeholder Eksternal (Wali & Calon Santri).",
+            // Slide 5
+            "Tunjukkan Tabel Matriks Hak Akses (RBAC Matrix Table). Terangkan bagaimana setiap peran memiliki kewenangan yang terisolasi ketat. Misalnya: Super Admin memiliki akses penuh, Admin Unit hanya mengelola unitnya, Guru hanya mengakses mapelnya, dan Wali Kelas memiliki otoritas tambahan untuk rapor.",
+            // Slide 6
+            "Jelaskan prinsip Least Privilege dan rincian wewenang spesifik: Super Admin mengontrol sistem global, Admin Unit menangani mutasi rombel & soal ujian, Bendahara mengontrol kas, Asatidz fokus pada pengajaran, Kamtib menjaga gerbang, dan Wali Santri memantau perkembangan anak.",
+            // Slide 7
+            "Jelaskan Modul Pilar 1: Website publik bernuansa Islami modern, fitur baru Kustomisasi Logo Resmi Pesantren yang otomatis tampil di Navbar, Footer, dan Sidebar SIAKAD, serta alur pendaftaran PPDB online multi-step yang otomatis menghasilkan NIS santri aktif.",
+            // Slide 8
+            "Sorot Modul Pilar 2: Kartu Santri Smart ID ber-barcode unik multifungsi (presensi, izin sambangan, cashless kantin), fitur Kenaikan Kelas Massal (Fast Class Promotion) 1-klik yang menghemat waktu TU 95%, dan manajemen kamar asrama.",
+            // Slide 9
+            "Jelaskan Modul Pilar 3: Guru mengunggah RPP modul ajar digital, pengumpulan naskah soal UTS/UAS terverifikasi oleh kurikulum dengan live preview PDF, serta fitur inovatif Tombol Ingatkan via WhatsApp 1-klik untuk guru yang belum mengumpulkan naskah soal.",
+            // Slide 10
+            "Terangkan Modul Pilar 4: Penilaian tugas & ujian terstruktur, penilaian ekstrakurikuler (Pramuka, Silat, Qiroah), Ruang Wali Kelas untuk review leger & catatan sikap, hingga pencetakan E-Rapor formal dan madin yang siap dibagikan.",
+            // Slide 11
+            "Jelaskan Modul Pilar 5: Presensi guru menggunakan GPS Geofencing radius 100m dari koordinat pesantren (anti fake-GPS), absensi sholat berjamaah 5 waktu, pengajian kitab kuning, absensi makan dapur santri, dan izin haid khusus santriwati agar tidak dihitung alpa.",
+            // Slide 12
+            "Jelaskan Modul Pilar 6: Pos Gerbang Kamtib dengan scanner barcode untuk tamu sambangan wali santri, perizinan santri pulang dengan auto-alarm keterlambatan kembali, serta buku takzir poin pelanggaran santri dan algoritma Radar Bolos 7 hari.",
+            // Slide 13
+            "Terangkan Modul Pilar 7: Keuangan pesantren terpadu dengan penagihan SPP bulanan otomatis, POS Kantin Cashless E-Money via scan kartu santri, Bank Mini santri dengan pembatasan limit saku, serta alur pengajuan proposal belanja divisi secara paperless.",
+            // Slide 14
+            "Sorot Modul Pilar 8: Penggajian guru (Payroll HR) otomatis terkoneksi KBM. Sistem menghitung honor mengajar berdasarkan jam riil kehadiran mengajar guru di kelas, menghasilkan slip gaji digital transparan dan akuntabel.",
+            // Slide 15
+            "Tekankan nilai ketenangan bagi orang tua pada Modul Pilar 9: Wali santri dapat memantau nilai akademik, kehadiran sholat jamaah, sisa saldo jajan kantin, riwayat izin pulang, dan membayar tagihan langsung dari smartphone 24/7.",
+            // Slide 16
+            "Bandingkan keunggulan sistem dengan software sekolah konvensional yang tidak memiliki modul kepesantrenan dan cashless. Sampaikan ringkasan efisiensi 90% waktu administrasi dan 100% transparansi kas, lalu buka sesi tanya jawab (Q&A) dengan audiens."
+        ];
+
+        function updateSlide(index) {
+            slides.forEach((s, i) => {
+                s.classList.toggle('active', i === index);
+            });
+            currentIndex = index;
+            const progress = ((index + 1) / total) * 100;
+            progressBar.style.width = progress + '%';
+            currentSlideNum.textContent = index + 1;
+
+            const currentSlide = slides[index];
+            const title = currentSlide.getAttribute('data-title') || 'Slide ' + (index + 1);
+            currentSlideTitle.textContent = title;
+
+            // Update speaker note
+            speakerNotesContent.innerHTML = `
+                <div style="margin-bottom: 12px; font-weight: 700; color: var(--primary);">Slide ${index + 1}: ${title}</div>
+                <p>${speakerNotes[index] || 'Tidak ada catatan pembicara untuk slide ini.'}</p>
+            `;
+
+            // Update overview active state
+            document.querySelectorAll('.overview-item').forEach((item, i) => {
+                item.classList.toggle('active', i === index);
+            });
+        }
+
+        function nextSlide() {
+            if (currentIndex < total - 1) {
+                updateSlide(currentIndex + 1);
+            }
+        }
+
+        function prevSlide() {
+            if (currentIndex > 0) {
+                updateSlide(currentIndex - 1);
+            }
+        }
+
+        function goToSlide(index) {
+            if (index >= 0 && index < total) {
+                updateSlide(index);
+                closeModal('overviewModal');
+            }
+        }
+
+        // Keyboard Controls
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') {
+                e.preventDefault();
+                nextSlide();
+            } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+                e.preventDefault();
+                prevSlide();
+            } else if (e.key === 'f' || e.key === 'F') {
+                toggleFullscreen();
+            } else if (e.key === 'o' || e.key === 'O') {
+                toggleOverview();
+            } else if (e.key === 'c' || e.key === 'C') {
+                toggleNotes();
+            } else if (e.key === 'Escape') {
+                closeModal('overviewModal');
+                closeModal('notesModal');
+            }
+        });
+
+        // Overview Grid Generator
+        slides.forEach((slide, idx) => {
+            const item = document.createElement('div');
+            item.className = 'overview-item' + (idx === 0 ? ' active' : '');
+            const title = slide.getAttribute('data-title') || 'Slide ' + (idx + 1);
+            item.innerHTML = `
+                <div class="overview-num">Slide ${idx + 1}</div>
+                <div>${title}</div>
+            `;
+            item.onclick = () => goToSlide(idx);
+            overviewGrid.appendChild(item);
+        });
+
+        function toggleOverview() {
+            const modal = document.getElementById('overviewModal');
+            modal.classList.toggle('open');
+        }
+
+        function toggleNotes() {
+            const modal = document.getElementById('notesModal');
+            modal.classList.toggle('open');
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.remove('open');
+        }
+
+        function closeModalOnOutside(event, modalId) {
+            if (event.target.id === modalId) {
+                closeModal(modalId);
+            }
+        }
+
+        function toggleFullscreen() {
+            if (!document.fullscreenElement) {
+                document.documentElement.requestFullscreen().catch(() => { });
+            } else {
+                if (document.exitFullscreen) {
+                    document.exitFullscreen();
+                }
+            }
+        }
+
+        // Initialize First Slide
+        updateSlide(0);
+    </script>
+</body>
+
+</html>

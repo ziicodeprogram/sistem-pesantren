@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: sistem-pesantren
+    runtime: docker
+    plan: free
+    envVars:
+      - key: DB_HOST
+        value: aws-1-eu-west-2.pooler.supabase.com
+      - key: DB_PORT
+        value: "5432"
+      - key: DB_NAME
+        value: postgres
+      - key: DB_USER
+        value: postgres.pptleegmcwdwjqbdhppq
+      - key: DB_PASS
+        sync: false
+      - key: DB_SSLMODE
+        value: require
+      - key: APP_ENV
+        value: prod
+      - key: APP_DEBUG
+        value: "false"
+      - key: FRONTEND_COOKIE_VALIDATION_KEY
+        generateValue: true
+      - key: BACKEND_COOKIE_VALIDATION_KEY
+        generateValue: true

@@ -1,0 +1,16 @@
+.container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0px solid black;
+    border-radius: 10pc;
+    background-color: rgb(25, 78, 163);
+}
+.halo{
+    font-size: 60px;
+    color: rgb(255, 255, 255);
+    font-family: 'Arial', sans-serif;
+
+}

@@ -1,0 +1,70 @@
+# yii console commands
+/yii
+/yii_test
+/yii_test.bat
+
+# environment & local secrets
+/.env
+/.env.*
+!/.env.example
+
+# database backups, dumps, private storage, and scratch scripts
+/backups/
+/backend/storage/
+/file mentah data/
+/scratch/
+/scratch_*.php
+/docs/
+/__pycache__/
+/runtime/
+/backend/runtime/
+/frontend/runtime/
+/console/runtime/
+/*.sql
+/*.dump
+/*.xlsx
+/*.pdf
+/*.bat
+/*.py
+/*.ps1
+
+# phpstorm project files
+.idea
+
+# visual studio code project files
+.vscode
+
+# netbeans project files
+nbproject
+
+# zend studio for eclipse project files
+.buildpath
+.project
+.settings
+
+# windows thumbnail cache
+Thumbs.db
+
+# composer vendor dir
+/vendor
+
+# composer itself is not needed
+composer.phar
+
+# Mac DS_Store Files
+.DS_Store
+
+# phpunit itself is not needed
+phpunit.phar
+# local phpunit config
+/phpunit.xml
+
+# vagrant runtime
+/.vagrant
+
+# ignore test entrypoints
+/frontend/web/index-test.php
+/backend/web/index-test.php
+
+.vercel
+.env*

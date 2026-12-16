@@ -1,0 +1,3416 @@
+{
+    "pengaturan-landing-page": {
+        "title": "Pengaturan Beranda (Landing Page)",
+        "icon": "dashicons-admin-home",
+        "sections": {
+            "identitas": {
+                "title": "🏛️ Identitas & Logo Pesantren (Navbar, Sidebar & Footer)",
+                "desc": "Atur logo resmi pondok pesantren dan teks identitas. Logo ini otomatis tampil di Navbar Frontend, Footer Frontend, Sidebar SIAKAD (Backend pojok kiri atas), dan Halaman Login.",
+                "fields": {
+                    "logo_pesantren": {
+                        "label": "Logo Resmi Pesantren",
+                        "type": "image",
+                        "desc": "Format PNG/JPG transparan direkomendasikan. Anda dapat memilih file langsung dari laptop atau mengisi URL gambar.",
+                        "default": ""
+                    },
+                    "brand_nama_pesantren": {
+                        "label": "Nama Utama Pesantren",
+                        "type": "text",
+                        "desc": "Nama pondok pesantren yang muncul di samping logo (contoh: DARUL HIKMAH)",
+                        "default": "DARUL HIKMAH"
+                    },
+                    "brand_subnama_pesantren": {
+                        "label": "Sub-nama / Tagline Lembaga",
+                        "type": "text",
+                        "desc": "Tagline atau nama cabang/lokasi (contoh: KYAI ABDAN • MAGELANG)",
+                        "default": "KYAI ABDAN • MAGELANG"
+                    }
+                }
+            },
+            "hero": {
+                "title": "🌟 Hero Section (Bagian Paling Atas)",
+                "desc": "Atur teks judul besar, latar belakang, visual santri, dan angka statistik di bagian paling atas beranda.",
+                "fields": {
+                    "hero_badge_teks": {
+                        "label": "Teks Badge Kecil",
+                        "type": "text",
+                        "desc": "Muncul di atas judul utama",
+                        "default": "Pondok Pesantren & Pendidikan Terpadu"
+                    },
+                    "judul_utama_hero": {
+                        "label": "Judul Utama Hero",
+                        "type": "textarea",
+                        "desc": "Dapat menggunakan format HTML seperti &lt;span class=\"text-gradient-gold\"&gt;teks&lt;/span&gt;",
+                        "default": "Mencetak Generasi <span class=\"text-gradient-gold\">Berilmu, Beradab,</span> dan Berdaya Saing Global"
+                    },
+                    "subjudul_hero": {
+                        "label": "Subjudul / Deskripsi Hero",
+                        "type": "textarea",
+                        "desc": "Penjelasan ringkas visi pesantren di bawah judul hero",
+                        "default": "Pondok Pesantren Darul Hikmah Kyai Abdan menghadirkan integrasi holistik antara penguasaan kitab kuning, tahfidzul qur'an, dan keunggulan akademik sains modern dari usia dini hingga perguruan tinggi."
+                    },
+                    "gambar_background_hero": {
+                        "label": "Gambar Background Hero",
+                        "type": "image",
+                        "desc": "Latar belakang foto bangunan atau suasana pesantren",
+                        "default": "https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?auto=format&fit=crop&q=80&w=1920"
+                    },
+                    "hero_gambar_visual": {
+                        "label": "Foto Visual Utama Santri",
+                        "type": "image",
+                        "desc": "Foto santri belajar atau berprestasi di sisi kanan",
+                        "default": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "hero_cta_daftar_teks": {
+                        "label": "Teks Tombol PPDB",
+                        "type": "text",
+                        "desc": "Label tombol utama",
+                        "default": "Daftar PPDB Online"
+                    },
+                    "hero_cta_jelajah_teks": {
+                        "label": "Teks Tombol Jelajah",
+                        "type": "text",
+                        "desc": "Label tombol sekunder",
+                        "default": "Jelajahi Jenjang Pendidikan"
+                    },
+                    "hero_stat_tahun": {
+                        "label": "Statistik Tahun Pengabdian",
+                        "type": "text",
+                        "desc": "Contoh: 19+",
+                        "default": "19+"
+                    },
+                    "hero_stat_jenjang": {
+                        "label": "Statistik Jumlah Jenjang",
+                        "type": "text",
+                        "desc": "Contoh: 6+",
+                        "default": "6+"
+                    },
+                    "hero_stat_santri": {
+                        "label": "Statistik Jumlah Santri",
+                        "type": "text",
+                        "desc": "Contoh: 1000+",
+                        "default": "1000+"
+                    },
+                    "hero_stat_akreditasi": {
+                        "label": "Nilai Akreditasi",
+                        "type": "text",
+                        "desc": "Contoh: A",
+                        "default": "A"
+                    },
+                    "hero_floating_1_judul": {
+                        "label": "Kartu Melayang 1: Judul",
+                        "type": "text",
+                        "desc": "Kartu aksen di dekat foto",
+                        "default": "Tahfidz & Kitab Kuning"
+                    },
+                    "hero_floating_1_sub": {
+                        "label": "Kartu Melayang 1: Subjudul",
+                        "type": "text",
+                        "desc": "Keterangan kartu",
+                        "default": "Sanad Muttashil"
+                    },
+                    "hero_floating_2_judul": {
+                        "label": "Kartu Melayang 2: Judul",
+                        "type": "text",
+                        "desc": "Kartu aksen kedua",
+                        "default": "Beasiswa Prestasi & Yatim"
+                    },
+                    "hero_floating_2_sub": {
+                        "label": "Kartu Melayang 2: Subjudul",
+                        "type": "text",
+                        "desc": "Keterangan kartu kedua",
+                        "default": "Kuota Terbatas TP 2026/2027"
+                    }
+                }
+            },
+            "usp": {
+                "title": "💎 4 Pilar Keunggulan (USP Bar)",
+                "desc": "Empat pilar nilai unggul pesantren yang tampil tepat di bawah hero section.",
+                "fields": {
+                    "usp_1_judul": {
+                        "label": "Pilar 1: Judul",
+                        "type": "text",
+                        "desc": "Judul keunggulan 1",
+                        "default": "Kurikulum Terpadu"
+                    },
+                    "usp_1_desc": {
+                        "label": "Pilar 1: Deskripsi",
+                        "type": "textarea",
+                        "desc": "Deskripsi ringkas pilar 1",
+                        "default": "Integrasi Kemenag, Kemendikbud & Kitab Turats."
+                    },
+                    "usp_2_judul": {
+                        "label": "Pilar 2: Judul",
+                        "type": "text",
+                        "desc": "Judul keunggulan 2",
+                        "default": "Tahfidzul Qur'an"
+                    },
+                    "usp_2_desc": {
+                        "label": "Pilar 2: Deskripsi",
+                        "type": "textarea",
+                        "desc": "Deskripsi ringkas pilar 2",
+                        "default": "Metode hafalan mutqin & bimbingan tahsin talaqqi."
+                    },
+                    "usp_3_judul": {
+                        "label": "Pilar 3: Judul",
+                        "type": "text",
+                        "desc": "Judul keunggulan 3",
+                        "default": "Bilingual & Digital"
+                    },
+                    "usp_3_desc": {
+                        "label": "Pilar 3: Deskripsi",
+                        "type": "textarea",
+                        "desc": "Deskripsi ringkas pilar 3",
+                        "default": "Kecakapan Bahasa Arab, Inggris & Literasi TI."
+                    },
+                    "usp_4_judul": {
+                        "label": "Pilar 4: Judul",
+                        "type": "text",
+                        "desc": "Judul keunggulan 4",
+                        "default": "Lingkungan Asrama 24 Jam"
+                    },
+                    "usp_4_desc": {
+                        "label": "Pilar 4: Deskripsi",
+                        "type": "textarea",
+                        "desc": "Deskripsi ringkas pilar 4",
+                        "default": "Pembentukan akhlakul karimah, disiplin & mandiri."
+                    }
+                }
+            },
+            "tentang": {
+                "title": "📖 Bagian Tentang Pesantren",
+                "desc": "Informasi sejarah singkat, foto representatif, dan 4 poin filosofi pesantren.",
+                "fields": {
+                    "tentang_subjudul": {
+                        "label": "Label Subjudul",
+                        "type": "text",
+                        "desc": "Contoh: Tentang Pesantren",
+                        "default": "Tentang Pesantren"
+                    },
+                    "tentang_judul": {
+                        "label": "Judul Section",
+                        "type": "text",
+                        "desc": "Judul bagian tentang",
+                        "default": "Pusat Peradaban & Pendidikan Islam Terpadu di Magelang"
+                    },
+                    "tentang_deskripsi": {
+                        "label": "Paragraf Deskripsi",
+                        "type": "textarea",
+                        "desc": "Ulasan tentang nilai, sejarah, dan lingkungan pesantren",
+                        "default": "Didirikan oleh Kyai Abdan, Pondok Pesantren Darul Hikmah menggabungkan keluhuran sanad keilmuan pesantren salaf dengan sistem persekolahan modern. Kami membimbing setiap santri agar tidak hanya cerdas secara intelektual, namun kokoh dalam aqidah, mulia dalam akhlak, dan terampil menghadapi era digital."
+                    },
+                    "tentang_gambar": {
+                        "label": "Foto Tentang Pesantren",
+                        "type": "image",
+                        "desc": "Foto gedung atau kegiatan santri",
+                        "default": "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&q=80&w=800"
+                    },
+                    "tentang_badge_tahun": {
+                        "label": "Badge Tahun",
+                        "type": "text",
+                        "desc": "Contoh: Sejak 2005",
+                        "default": "Sejak 2005"
+                    },
+                    "tentang_badge_sub": {
+                        "label": "Sub Badge",
+                        "type": "text",
+                        "desc": "Keterangan di badge",
+                        "default": "Mencetak Kader Ulama & Cendekia"
+                    },
+                    "tentang_poin_1_judul": {
+                        "label": "Poin 1: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Sanad Keilmuan Otentik"
+                    },
+                    "tentang_poin_1_desc": {
+                        "label": "Poin 1: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Kajian berkesinambungan bersambung hingga para muallif kitab."
+                    },
+                    "tentang_poin_2_judul": {
+                        "label": "Poin 2: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Pendidikan Berkesinambungan"
+                    },
+                    "tentang_poin_2_desc": {
+                        "label": "Poin 2: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Dari PAUD hingga Program Magister S2 di satu naungan."
+                    },
+                    "tentang_poin_3_judul": {
+                        "label": "Poin 3: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Suasana Pegunungan Asri"
+                    },
+                    "tentang_poin_3_desc": {
+                        "label": "Poin 3: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Terletak di Pakis, Magelang yang sejuk, tenang, dan kondusif untuk belajar."
+                    },
+                    "tentang_poin_4_judul": {
+                        "label": "Poin 4: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Pembinaan Karakter 24 Jam"
+                    },
+                    "tentang_poin_4_desc": {
+                        "label": "Poin 4: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pendampingan ustadz dan ustadzah dalam setiap sendi kehidupan asrama."
+                    },
+                    "tentang_tahun": {
+                        "label": "Statistik Tahun Berdiri / Pengabdian",
+                        "type": "text",
+                        "desc": "Badge angka pengalaman pada foto tentang (Contoh: 19+)",
+                        "default": "19+"
+                    },
+                    "tentang_jenjang": {
+                        "label": "Statistik Jumlah Jenjang",
+                        "type": "text",
+                        "desc": "Badge angka jenjang di bagian tentang (Contoh: 6+)",
+                        "default": "6+"
+                    }
+                }
+            },
+            "ekosistem": {
+                "title": "🎓 Ekosistem 6 Jenjang Pendidikan & Unit Baru",
+                "desc": "Atur teks pada kartu 6 unit pendidikan (PAUD, MI, MTs, MA, S1, S2) dan banner SMK baru.",
+                "fields": {
+                    "ekosistem_subjudul": {
+                        "label": "Subjudul Ekosistem",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Ekosistem Pendidikan Berkelanjutan"
+                    },
+                    "ekosistem_judul": {
+                        "label": "Judul Ekosistem",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Satu Kompleks Pesantren, Enam Jenjang Pendidikan"
+                    },
+                    "ekosistem_deskripsi": {
+                        "label": "Deskripsi Ekosistem",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Menyediakan jalur pendidikan berjenjang dan komprehensif mulai dari pendidikan anak usia dini, madrasah dasar & menengah, hingga jenjang magister perguruan tinggi."
+                    },
+                    "unit_1_nama": {
+                        "label": "Unit 1: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "PAUD Qu ABC Elrahma"
+                    },
+                    "unit_1_badge": {
+                        "label": "Unit 1: Badge",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Pendidikan Anak Usia Dini"
+                    },
+                    "unit_1_tag": {
+                        "label": "Unit 1: Tag Status",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Usia 3 - 6 Tahun"
+                    },
+                    "unit_1_deskripsi": {
+                        "label": "Unit 1: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Membangun fondasi karakter, kecintaan pada Al-Qur'an, dan stimulasi motorik anak melalui metode bermain yang Islami."
+                    },
+                    "unit_1_logo": {
+                        "label": "Unit 1: Logo / Foto",
+                        "type": "image",
+                        "desc": "",
+                        "default": ""
+                    },
+                    "unit_2_nama": {
+                        "label": "Unit 2: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "MI Al-Qur'an"
+                    },
+                    "unit_2_badge": {
+                        "label": "Unit 2: Badge",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Madrasah Ibtidaiyah"
+                    },
+                    "unit_2_tag": {
+                        "label": "Unit 2: Tag Status",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Akreditasi A • Fullday"
+                    },
+                    "unit_2_deskripsi": {
+                        "label": "Unit 2: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pendidikan dasar unggulan dengan integrasi Kurikulum Merdeka Kemenag, hafalan juz 30 mutqin, dan adab harian."
+                    },
+                    "unit_2_logo": {
+                        "label": "Unit 2: Logo / Foto",
+                        "type": "image",
+                        "desc": "",
+                        "default": ""
+                    },
+                    "unit_3_nama": {
+                        "label": "Unit 3: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "MTs YASPI Pakis"
+                    },
+                    "unit_3_badge": {
+                        "label": "Unit 3: Badge",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Madrasah Tsanawiyah"
+                    },
+                    "unit_3_tag": {
+                        "label": "Unit 3: Tag Status",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Akreditasi A • Asrama / Reguler"
+                    },
+                    "unit_3_deskripsi": {
+                        "label": "Unit 3: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pendidikan tingkat menengah dengan keseimbangan sains, literasi bahasa, bimbingan tahfidz, dan pembiasaan asrama."
+                    },
+                    "unit_3_logo": {
+                        "label": "Unit 3: Logo / Foto",
+                        "type": "image",
+                        "desc": "",
+                        "default": ""
+                    },
+                    "unit_4_nama": {
+                        "label": "Unit 4: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "MA Progresif"
+                    },
+                    "unit_4_badge": {
+                        "label": "Unit 4: Badge",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Madrasah Aliyah"
+                    },
+                    "unit_4_tag": {
+                        "label": "Unit 4: Tag Status",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Jurusan IPA, IPS & Agama"
+                    },
+                    "unit_4_deskripsi": {
+                        "label": "Unit 4: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Persiapan matang menuju Perguruan Tinggi Negeri (PTN) & Timur Tengah dengan pembinaan riset, tahfidz, dan kitab kuning."
+                    },
+                    "unit_4_logo": {
+                        "label": "Unit 4: Logo / Foto",
+                        "type": "image",
+                        "desc": "",
+                        "default": ""
+                    },
+                    "unit_5_nama": {
+                        "label": "Unit 5: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "S1 FAI UNDARIS"
+                    },
+                    "unit_5_badge": {
+                        "label": "Unit 5: Badge",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Perguruan Tinggi (S1)"
+                    },
+                    "unit_5_tag": {
+                        "label": "Unit 5: Tag Status",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Gelar S.Pd & S.Ag"
+                    },
+                    "unit_5_deskripsi": {
+                        "label": "Unit 5: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Program Sarjana Fakultas Agama Islam untuk mencetak sarjana cendekia muslim yang profesional, berwawasan luas, dan berintegritas."
+                    },
+                    "unit_5_logo": {
+                        "label": "Unit 5: Logo / Foto",
+                        "type": "image",
+                        "desc": "",
+                        "default": ""
+                    },
+                    "unit_6_nama": {
+                        "label": "Unit 6: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "S2 FAI UNDARIS"
+                    },
+                    "unit_6_badge": {
+                        "label": "Unit 6: Badge",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Pascasarjana (S2)"
+                    },
+                    "unit_6_tag": {
+                        "label": "Unit 6: Tag Status",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Gelar Magister (M.Pd)"
+                    },
+                    "unit_6_deskripsi": {
+                        "label": "Unit 6: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Program Magister Pendidikan Agama Islam untuk penguatan riset akademik, kepemimpinan pendidikan, dan keahlian metodologi Islam."
+                    },
+                    "unit_6_logo": {
+                        "label": "Unit 6: Logo / Foto",
+                        "type": "image",
+                        "desc": "",
+                        "default": ""
+                    },
+                    "smk_badge": {
+                        "label": "Banner SMK: Badge",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Segera Hadir"
+                    },
+                    "smk_judul": {
+                        "label": "Banner SMK: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Pengembangan Unit Baru: SMK Darul Hikmah Kyai Abdan"
+                    },
+                    "smk_deskripsi": {
+                        "label": "Banner SMK: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Sekolah Menengah Kejuruan modern berbasis vokasi industri 4.0, teknologi digital, rekayasa perangkat lunak, dan kewirausahaan santri dengan landasan moral pesantren yang kokoh."
+                    }
+                }
+            },
+            "diniyah": {
+                "title": "🕌 Pendidikan Diniyah Salafiyah & Sanad Kitab",
+                "desc": "Pengaturan kajian kitab kuning, mata pelajaran salaf, sanad, dan jadwal harian santri.",
+                "fields": {
+                    "diniyah_subjudul": {
+                        "label": "Subjudul Diniyah",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Jantung Kepesantrenan"
+                    },
+                    "diniyah_judul": {
+                        "label": "Judul Diniyah",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Pendidikan Diniyah Salafiyah & Tahfidzul Qur'an"
+                    },
+                    "diniyah_deskripsi": {
+                        "label": "Deskripsi Diniyah",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Menjaga kemurnian tradisi pesantren salaf melalui metode Sorogan, Bandongan, dan Wetonan dalam mengkaji kitab-kitab muktabarah para ulama Ahlussunnah wal Jama'ah an-Nahdliyyah."
+                    },
+                    "diniyah_gambar": {
+                        "label": "Foto Kajian Diniyah",
+                        "type": "image",
+                        "desc": "",
+                        "default": "https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&q=80&w=800"
+                    },
+                    "diniyah_jadwal_jam": {
+                        "label": "Jadwal Operasional Harian",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Pukul 03.30 - 22.00 WIB"
+                    },
+                    "diniyah_jadwal_desc": {
+                        "label": "Keterangan Jadwal",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Dari Qiyamul Lail, Diniyah Pagi, Sekolah Formal, hingga Halaqah Ba'da Isya."
+                    },
+                    "diniyah_mapel_1": {
+                        "label": "Mapel 1: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Al-Qur'an & Tajwid"
+                    },
+                    "diniyah_mapel_1_desc": {
+                        "label": "Mapel 1: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Tahsinul Qiro'ah, Makhorijul Huruf, dan Sanad Qira'ah"
+                    },
+                    "diniyah_mapel_2": {
+                        "label": "Mapel 2: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Fiqih Syafi'iyyah"
+                    },
+                    "diniyah_mapel_2_desc": {
+                        "label": "Mapel 2: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Safinatun Najah, Fathul Qorib, Fathul Mu'in"
+                    },
+                    "diniyah_mapel_3": {
+                        "label": "Mapel 3: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Kajian Hadits"
+                    },
+                    "diniyah_mapel_3_desc": {
+                        "label": "Mapel 3: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Arba'in Nawawiyyah & Riyadhus Shalihin"
+                    },
+                    "diniyah_mapel_4": {
+                        "label": "Mapel 4: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Bahasa Arab Aktif"
+                    },
+                    "diniyah_mapel_4_desc": {
+                        "label": "Mapel 4: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Muhadatsah, Muthola'ah, Insya', dan Mufrodat"
+                    },
+                    "diniyah_mapel_5": {
+                        "label": "Mapel 5: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Nahwu & Shorof"
+                    },
+                    "diniyah_mapel_5_desc": {
+                        "label": "Mapel 5: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Al-Jurumiyah, Imrithi, hingga Alfiyah Ibnu Malik"
+                    },
+                    "diniyah_mapel_6": {
+                        "label": "Mapel 6: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Akhlak & Tasawuf"
+                    },
+                    "diniyah_mapel_6_desc": {
+                        "label": "Mapel 6: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Ta'limul Muta'allim & Bidayatul Hidayah"
+                    }
+                }
+            },
+            "nilai": {
+                "title": "🌱 Nilai & Karakter Santri",
+                "desc": "Empat pilar pembentukan karakter santri pesantren.",
+                "fields": {
+                    "nilai_subjudul": {
+                        "label": "Subjudul Bagian",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Nilai & Karakter Santri"
+                    },
+                    "nilai_judul": {
+                        "label": "Judul Bagian",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Empat Pilar Pembentukan Generasi Rabbani"
+                    },
+                    "nilai_deskripsi": {
+                        "label": "Deskripsi Nilai",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Mempersiapkan santri yang tangguh memegang teguh aqidah Islam, berakhlak mulia, dan siap bersaing di kancah nasional maupun internasional."
+                    },
+                    "nilai_1_judul": {
+                        "label": "Pilar Karakter 1: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Kedalaman Spiritual"
+                    },
+                    "nilai_1_desc": {
+                        "label": "Pilar Karakter 1: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pembiasaan ibadah fardhu berjama'ah, shalat dhuha, tahajud, dan wirid rotib as-salafush sholih."
+                    },
+                    "nilai_2_judul": {
+                        "label": "Pilar Karakter 2: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Keunggulan Akademik"
+                    },
+                    "nilai_2_desc": {
+                        "label": "Pilar Karakter 2: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Kurikulum sains, matematika, dan literasi modern yang menstimulasi daya kritis dan analisis ilmiah."
+                    },
+                    "nilai_3_judul": {
+                        "label": "Pilar Karakter 3: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Kemandirian & Adab"
+                    },
+                    "nilai_3_desc": {
+                        "label": "Pilar Karakter 3: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Kehidupan asrama melatih empati, kepemimpinan (qiyadah), kebersihan, dan tanggung jawab sosial."
+                    },
+                    "nilai_4_judul": {
+                        "label": "Pilar Karakter 4: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Kecakapan Digital"
+                    },
+                    "nilai_4_desc": {
+                        "label": "Pilar Karakter 4: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pengenalan teknologi komputasi, desain, dan media dakwah digital yang santun dan produktif."
+                    }
+                }
+            },
+            "testimoni": {
+                "title": "💬 Testimoni Santri, Alumni & Wali Murid",
+                "desc": "Ulasan pengalaman nyata santri dan wali santri di beranda.",
+                "fields": {
+                    "testi_subjudul": {
+                        "label": "Subjudul Bagian",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Suara Keluarga Darul Hikmah"
+                    },
+                    "testi_judul": {
+                        "label": "Judul Bagian",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Pengalaman Nyata Santri & Wali Murid"
+                    },
+                    "testi_deskripsi": {
+                        "label": "Deskripsi Bagian",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Kepercayaan orang tua adalah amanah terbesar bagi kami dalam membimbing putra-putri tercinta."
+                    },
+                    "testi_1_nama": {
+                        "label": "Testi 1: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Bpk. H. Abdullah Siregar"
+                    },
+                    "testi_1_role": {
+                        "label": "Testi 1: Peran / Profesi",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Wali Santri MTs YASPI Pakis"
+                    },
+                    "testi_1_badge": {
+                        "label": "Testi 1: Badge Verifikasi",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Wali Santri Terverifikasi"
+                    },
+                    "testi_1_foto": {
+                        "label": "Testi 1: Foto",
+                        "type": "image",
+                        "desc": "",
+                        "default": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150"
+                    },
+                    "testi_1_teks": {
+                        "label": "Testi 1: Pesan / Kutipan",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Alhamdulillah, sejak mondok di Darul Hikmah, putra kami tidak hanya meraih nilai akademik memuaskan di MTs, tapi hafalan Qur'annya bertambah pesat dan akhlaknya kepada orang tua sangat santun."
+                    },
+                    "testi_2_nama": {
+                        "label": "Testi 2: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Siti Nurhaliza, S.Ag"
+                    },
+                    "testi_2_role": {
+                        "label": "Testi 2: Peran / Profesi",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Mahasiswi Berprestasi & Alumni"
+                    },
+                    "testi_2_badge": {
+                        "label": "Testi 2: Badge Verifikasi",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Alumni MA Progresif"
+                    },
+                    "testi_2_foto": {
+                        "label": "Testi 2: Foto",
+                        "type": "image",
+                        "desc": "",
+                        "default": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=150"
+                    },
+                    "testi_2_teks": {
+                        "label": "Testi 2: Pesan / Kutipan",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Integrasi keilmuan di sini luar biasa. Di kelas formal kami dibimbing tembus PTN favorit, dan di malam hari kami mengaji kitab turats bersama para kiai. Fondasi adab ini menjadi bekal berharga di kampus."
+                    },
+                    "testi_3_nama": {
+                        "label": "Testi 3: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Ibu dr. Rahmawati"
+                    },
+                    "testi_3_role": {
+                        "label": "Testi 3: Peran / Profesi",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Wali Murid MI Al-Qur'an"
+                    },
+                    "testi_3_badge": {
+                        "label": "Testi 3: Badge Verifikasi",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Wali Murid MI"
+                    },
+                    "testi_3_foto": {
+                        "label": "Testi 3: Foto",
+                        "type": "image",
+                        "desc": "",
+                        "default": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=150"
+                    },
+                    "testi_3_teks": {
+                        "label": "Testi 3: Pesan / Kutipan",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Sebagai orang tua bekerja, menitipkan ananda di MI Al-Qur'an adalah keputusan paling menenangkan. Lingkungan guru sangat perhatian, anak bahagia, dan hafalan doa harian langsung dipraktekkan di rumah."
+                    }
+                }
+            },
+            "faq": {
+                "title": "❓ FAQ (Tanya Jawab Populer)",
+                "desc": "Daftar pertanyaan dan jawaban seputar pendaftaran santri baru dan asrama.",
+                "fields": {
+                    "faq_subjudul": {
+                        "label": "Subjudul Bagian",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Tanya Jawab"
+                    },
+                    "faq_judul": {
+                        "label": "Judul Bagian",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Pertanyaan yang Sering Diajukan"
+                    },
+                    "faq_deskripsi": {
+                        "label": "Deskripsi FAQ",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Informasi praktis seputar pendaftaran santri baru, sistem asrama, dan kurikulum pesantren."
+                    },
+                    "faq_1_tanya": {
+                        "label": "FAQ 1: Pertanyaan",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Bagaimana alur pendaftaran santri baru (PPDB) di Darul Hikmah?"
+                    },
+                    "faq_1_jawab": {
+                        "label": "FAQ 1: Jawaban",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pendaftaran dapat dilakukan secara online melalui menu <strong>Daftar PPDB</strong> di website ini atau datang langsung ke sekretariat pesantren. Setelah mengisi formulir dan mengunggah berkas, calon santri akan dijadwalkan untuk tes kemampuan membaca Al-Qur'an, tes akademik dasar, dan wawancara peminatan bersama wali santri."
+                    },
+                    "faq_2_tanya": {
+                        "label": "FAQ 2: Pertanyaan",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Apakah santri jenjang MTs dan MA wajib bermukim di asrama?"
+                    },
+                    "faq_2_jawab": {
+                        "label": "FAQ 2: Jawaban",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Untuk jenjang MTs dan MA tersedia program <strong>Asrama Penuh (Boarding)</strong> dan <strong>Program Non-Asrama (Fullday)</strong> bagi warga sekitar. Namun, kami sangat menyarankan program asrama agar santri mendapatkan pembinaan diniyah, tahfidz, dan bahasa secara optimal 24 jam."
+                    },
+                    "faq_3_tanya": {
+                        "label": "FAQ 3: Pertanyaan",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Bagaimana penyelarasan antara kurikulum sekolah dan pesantren?"
+                    },
+                    "faq_3_jawab": {
+                        "label": "FAQ 3: Jawaban",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Jadwal harian telah dirancang terintegrasi dan proporsional. Pagi hari (07.00 - 13.30) difokuskan pada kegiatan sekolah formal nasional, sore hari untuk kajian sorogan kitab dan muhadatsah bahasa, serta malam hari untuk halaqah tahfidzul qur'an dan tadarus bersama pengasuh asrama."
+                    },
+                    "faq_4_tanya": {
+                        "label": "FAQ 4: Pertanyaan",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Apakah tersedia program beasiswa bagi santri berprestasi atau yatim/dhuafa?"
+                    },
+                    "faq_4_jawab": {
+                        "label": "FAQ 4: Jawaban",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Ya, Yayasan Pondok Pesantren Darul Hikmah menyediakan beasiswa prestasi bagi calon santri penghafal Al-Qur'an minimal 5 juz, beasiswa juara olimpiade sains/seni, serta beasiswa khusus santri yatim dan keluarga prasejahtera melalui seleksi berkas dan survei tim sosial."
+                    }
+                }
+            },
+            "cta": {
+                "title": "📢 Banner CTA Pendaftaran PPDB",
+                "desc": "Banner ajakan pendaftaran di bagian bawah beranda.",
+                "fields": {
+                    "cta_badge": {
+                        "label": "Badge Banner",
+                        "type": "text",
+                        "desc": "",
+                        "default": "PPDB Tahun Pelajaran 2026/2027"
+                    },
+                    "cta_judul": {
+                        "label": "Judul Banner CTA",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Mari Bergabung Bersama Keluarga Besar Darul Hikmah Kyai Abdan"
+                    },
+                    "cta_deskripsi": {
+                        "label": "Deskripsi Banner",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Wujudkan impian putra-putri Anda menjadi generasi berilmu, bertauhid kokoh, dan berakhlakul karimah. Dapatkan konsultasi gratis dan panduan pendaftaran santri baru bersama tim sekretariat kami."
+                    },
+                    "cta_wa_nomor": {
+                        "label": "Nomor WhatsApp Hotline",
+                        "type": "text",
+                        "desc": "Format internasional tanpa tanda plus (cth: 6285727221118)",
+                        "default": "6285727221118"
+                    },
+                    "cta_wa_teks": {
+                        "label": "Pesan WhatsApp Default",
+                        "type": "textarea",
+                        "desc": "Teks yang otomatis terisi saat pengunjung klik tombol WA",
+                        "default": "Assalamu'alaikum Admin PPDB Darul Hikmah, mohon info brosur dan biaya pendaftaran"
+                    }
+                }
+            },
+            "peta_beranda": {
+                "title": "🗺️ Peta Lokasi Google Maps Beranda",
+                "desc": "Tautan embed peta lokasi pesantren yang muncul di bagian bawah beranda.",
+                "fields": {
+                    "kontak_maps_url": {
+                        "label": "URL Embed Google Maps (iframe src)",
+                        "type": "textarea",
+                        "desc": "URL embed Google Maps",
+                        "default": "https://maps.google.com/maps?q=-7.4540617,110.3111716+(Madrasah+Aliyah+Darul+Hikmah+Kyai+Abdan)&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                    }
+                }
+            }
+        }
+    },
+    "pengaturan-kontak": {
+        "title": "Pengaturan Kontak, Header, Footer & Media Sosial",
+        "icon": "dashicons-phone",
+        "sections": {
+            "kontak_hero": {
+                "title": "🌟 Header Halaman Kontak & Layanan",
+                "desc": "Atur judul besar, badge, subjudul, dan jam operasional pelayanan kantor pada halaman Hubungi Kami.",
+                "fields": {
+                    "kontak_hero_badge": {
+                        "label": "Badge Hero Kontak",
+                        "type": "text",
+                        "desc": "Teks label kecil di atas judul",
+                        "default": "Layanan Sekretariat Terpadu"
+                    },
+                    "kontak_hero_judul": {
+                        "label": "Judul Utama Hero Kontak",
+                        "type": "textarea",
+                        "desc": "Dapat menggunakan tag HTML",
+                        "default": "Pintu Silaturahmi & Informasi <span class=\"text-gradient-gold\">Terbuka Lebar</span>"
+                    },
+                    "kontak_hero_desc": {
+                        "label": "Deskripsi Singkat Hero",
+                        "type": "textarea",
+                        "desc": "Penjelasan layanan di bawah judul utama",
+                        "default": "Kami siap melayani kebutuhan informasi seputar pendaftaran santri baru, jadwal kunjungan wali murid, permohonan surat akademik, serta konsultasi program pendidikan."
+                    },
+                    "kontak_jam_pelayanan": {
+                        "label": "Jam Pelayanan Kantor",
+                        "type": "text",
+                        "desc": "Jam operasional kantor sekretariat",
+                        "default": "Senin - Sabtu: 07.30 - 16.00 WIB"
+                    }
+                }
+            },
+            "info_kontak": {
+                "title": "📍 Alamat, Nomor Telepon & Lokasi Maps",
+                "desc": "Informasi kontak resmi yang tampil di halaman kontak, topbar, dan footer website.",
+                "fields": {
+                    "kontak_alamat": {
+                        "label": "Alamat Lengkap Pesantren",
+                        "type": "textarea",
+                        "desc": "Alamat fisik kampus pesantren",
+                        "default": "Jl. Balak. 03km Kembangkuning, Kembang Kuning, Rejosari, Kec. Pakis, Kabupaten Magelang, Jawa Tengah 56266"
+                    },
+                    "kontak_whatsapp": {
+                        "label": "Nomor WhatsApp Call Center Utama",
+                        "type": "text",
+                        "desc": "Format internasional (misal: +62 857-2722-1118)",
+                        "default": "+62 857-2722-1118"
+                    },
+                    "kontak_telepon": {
+                        "label": "Nomor Telepon Kantor",
+                        "type": "text",
+                        "desc": "Nomor telepon kantor / sambungan resmi",
+                        "default": "+62 857-2722-1118"
+                    },
+                    "kontak_email": {
+                        "label": "Alamat Email Korespondensi",
+                        "type": "text",
+                        "desc": "Email resmi pesantren",
+                        "default": "ponpeskyaiabdan@gmail.com"
+                    },
+                    "kontak_maps_url": {
+                        "label": "URL Embed Google Maps (iframe src)",
+                        "type": "textarea",
+                        "desc": "Tautan embed peta lokasi",
+                        "default": "https://maps.google.com/maps?q=-7.4540617,110.3111716+(Madrasah+Aliyah+Darul+Hikmah+Kyai+Abdan)&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                    },
+                    "kontak_maps_link": {
+                        "label": "Link Google Maps (Petunjuk Arah)",
+                        "type": "text",
+                        "desc": "Link Google Maps yang terbuka saat tombol Petunjuk Arah diklik",
+                        "default": "https://maps.app.goo.gl/CPz63UW6NWooJAHY9"
+                    }
+                }
+            },
+            "departemen_wa": {
+                "title": "📱 Layanan WhatsApp Cepat per Departemen",
+                "desc": "Atur kontak 4 bagian/unit kerja di halaman kontak (PPDB, Keuangan, Kesantrian Putra, Kesantrian Putri).",
+                "fields": {
+                    "kontak_dept_1_nama": {
+                        "label": "Departemen 1: Nama Bagian",
+                        "type": "text",
+                        "desc": "Contoh: Panitia PPDB",
+                        "default": "Panitia PPDB"
+                    },
+                    "kontak_dept_1_desc": {
+                        "label": "Departemen 1: Keterangan Layanan",
+                        "type": "text",
+                        "desc": "Layanan yang dicakup",
+                        "default": "Pendaftaran santri baru, tes seleksi, & rincian biaya."
+                    },
+                    "kontak_dept_1_wa": {
+                        "label": "Departemen 1: Nomor WhatsApp",
+                        "type": "text",
+                        "desc": "Nomor WhatsApp admin 1",
+                        "default": "+62 831-2878-2173"
+                    },
+                    "kontak_dept_2_nama": {
+                        "label": "Departemen 2: Nama Bagian",
+                        "type": "text",
+                        "desc": "Contoh: Biro Keuangan",
+                        "default": "Biro Keuangan"
+                    },
+                    "kontak_dept_2_desc": {
+                        "label": "Departemen 2: Keterangan Layanan",
+                        "type": "text",
+                        "desc": "Layanan yang dicakup",
+                        "default": "Konfirmasi pembayaran SPP, syahriah, & rekening resmi."
+                    },
+                    "kontak_dept_2_wa": {
+                        "label": "Departemen 2: Nomor WhatsApp",
+                        "type": "text",
+                        "desc": "Nomor WhatsApp admin 2",
+                        "default": "+62 821-3380-0683"
+                    },
+                    "kontak_dept_3_nama": {
+                        "label": "Departemen 3: Nama Bagian",
+                        "type": "text",
+                        "desc": "Contoh: Kesantrian Putra",
+                        "default": "Kesantrian Putra"
+                    },
+                    "kontak_dept_3_desc": {
+                        "label": "Departemen 3: Keterangan Layanan",
+                        "type": "text",
+                        "desc": "Layanan yang dicakup",
+                        "default": "Perizinan santri putra, kesehatan, dan jadwal sambang."
+                    },
+                    "kontak_dept_3_wa": {
+                        "label": "Departemen 3: Nomor WhatsApp",
+                        "type": "text",
+                        "desc": "Nomor WhatsApp admin 3",
+                        "default": "+62 856-4321-0388"
+                    },
+                    "kontak_dept_4_nama": {
+                        "label": "Departemen 4: Nama Bagian",
+                        "type": "text",
+                        "desc": "Contoh: Kesantrian Putri",
+                        "default": "Kesantrian Putri"
+                    },
+                    "kontak_dept_4_desc": {
+                        "label": "Departemen 4: Keterangan Layanan",
+                        "type": "text",
+                        "desc": "Layanan yang dicakup",
+                        "default": "Perizinan santri putri, kesehatan, dan titipan paket asrama."
+                    },
+                    "kontak_dept_4_wa": {
+                        "label": "Departemen 4: Nomor WhatsApp",
+                        "type": "text",
+                        "desc": "Nomor WhatsApp admin 4",
+                        "default": "+62 852-2563-1875"
+                    }
+                }
+            },
+            "sambang_santri": {
+                "title": "👥 Ketentuan & Adab Sambang (Kunjungan Wali Santri)",
+                "desc": "Panduan sambang santri di halaman kontak.",
+                "fields": {
+                    "kontak_sambang_judul": {
+                        "label": "Judul Bagian Sambang",
+                        "type": "text",
+                        "desc": "Judul blok sambang",
+                        "default": "Adab & Ketentuan Sambang Santri"
+                    },
+                    "kontak_sambang_desc": {
+                        "label": "Deskripsi Sambang",
+                        "type": "textarea",
+                        "desc": "Pengantar tata tertib sambang",
+                        "default": "Demi menjaga kekhidmatan proses belajar mengajar dan tarbiyah di pondok, kami mengimbau wali santri untuk memperhatikan ketentuan kunjungan berikut."
+                    },
+                    "kontak_sambang_rule_1_judul": {
+                        "label": "Aturan 1: Judul",
+                        "type": "text",
+                        "desc": "Aturan jadwal",
+                        "default": "Jadwal Kunjungan"
+                    },
+                    "kontak_sambang_rule_1_desc": {
+                        "label": "Aturan 1: Keterangan",
+                        "type": "textarea",
+                        "desc": "Keterangan jadwal sambang",
+                        "default": "Hanya diperkenankan pada hari Ahad (Minggu) pekan ke-2 dan ke-4, pukul 08.00 - 16.30 WIB."
+                    },
+                    "kontak_sambang_rule_2_judul": {
+                        "label": "Aturan 2: Judul",
+                        "type": "text",
+                        "desc": "Aturan pakaian",
+                        "default": "Pakaian & Busana"
+                    },
+                    "kontak_sambang_rule_2_desc": {
+                        "label": "Aturan 2: Keterangan",
+                        "type": "textarea",
+                        "desc": "Keterangan busana santun",
+                        "default": "Wajib berbusana muslim/muslimah rapi dan sopan (menutup aurat) di seluruh kawasan pesantren."
+                    },
+                    "kontak_sambang_rule_3_judul": {
+                        "label": "Aturan 3: Judul",
+                        "type": "text",
+                        "desc": "Aturan larangan merokok",
+                        "default": "Kawasan Bebas Rokok"
+                    },
+                    "kontak_sambang_rule_3_desc": {
+                        "label": "Aturan 3: Keterangan",
+                        "type": "textarea",
+                        "desc": "Larangan merokok di pesantren",
+                        "default": "Dilarang keras merokok di seluruh lingkungan asrama, madrasah, dan serambi masjid."
+                    },
+                    "kontak_sambang_rule_4_judul": {
+                        "label": "Aturan 4: Judul",
+                        "type": "text",
+                        "desc": "Aturan paket barang",
+                        "default": "Titipan Paket / Makanan"
+                    },
+                    "kontak_sambang_rule_4_desc": {
+                        "label": "Aturan 4: Keterangan",
+                        "type": "textarea",
+                        "desc": "Prosedur titipan paket santri",
+                        "default": "Titipan paket makanan di luar hari sambang wajib diserahkan melalui Pos Keamanan (Satpam)."
+                    }
+                }
+            },
+            "medsos": {
+                "title": "🌐 Akun Media Sosial Resmi",
+                "desc": "Tautan ke akun media sosial resmi pondok pesantren.",
+                "fields": {
+                    "sosmed_facebook": {
+                        "label": "URL Facebook",
+                        "type": "text",
+                        "desc": "Tautan halaman FB",
+                        "default": "https://www.facebook.com/share/1DZiyQMgJb/"
+                    },
+                    "sosmed_instagram": {
+                        "label": "URL Instagram",
+                        "type": "text",
+                        "desc": "Tautan akun IG",
+                        "default": "https://www.instagram.com/ponpes_kyaiabdan?stkn=dzNrendtdzRxenlt"
+                    },
+                    "sosmed_youtube": {
+                        "label": "URL Channel YouTube",
+                        "type": "text",
+                        "desc": "Tautan channel YouTube",
+                        "default": "https://www.youtube.com/@PonpesKyaiAbdan/featured"
+                    },
+                    "sosmed_tiktok": {
+                        "label": "URL TikTok",
+                        "type": "text",
+                        "desc": "Tautan profil TikTok",
+                        "default": "https://www.tiktok.com/@ponpes_kyaiabdan?_r=1&_t=ZS-9AAPIWnnGLs"
+                    }
+                }
+            },
+            "global_layout": {
+                "title": "📑 Topbar & Footer Website",
+                "desc": "Teks pengumuman di atas navbar dan deskripsi profil di footer.",
+                "fields": {
+                    "topbar_tag": {
+                        "label": "Teks Pengumuman Topbar",
+                        "type": "text",
+                        "desc": "Muncul di baris paling atas website",
+                        "default": "PPDB 2026/2027 Dibuka"
+                    },
+                    "footer_deskripsi": {
+                        "label": "Deskripsi Pesantren di Footer",
+                        "type": "textarea",
+                        "desc": "Deskripsi singkat profil pesantren di bagian bawah website",
+                        "default": "Membina generasi muslim unggul yang berakhlakul karimah, berakar kuat pada nilai salafush sholih, dan menguasai keilmuan sains & teknologi modern."
+                    }
+                }
+            }
+        }
+    },
+    "pengaturan-profil": {
+        "title": "Pengaturan Halaman Profil Pesantren",
+        "icon": "dashicons-id",
+        "sections": {
+            "profil_hero": {
+                "title": "🌟 Header & Statistik Profil",
+                "desc": "Teks banner atas dan ringkasan capaian di halaman Profil.",
+                "fields": {
+                    "profil_hero_badge": {
+                        "label": "Badge Header",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Sejarah, Visi Misi & Masyayikh"
+                    },
+                    "profil_hero_judul": {
+                        "label": "Judul Header Profil",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Jejak Langkah, Spirit Nilai & <span class=\"text-gradient-gold\">Khidmah Umat</span>"
+                    },
+                    "profil_hero_desc": {
+                        "label": "Deskripsi Header",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Menyelami perjalanan panjang Pondok Pesantren Darul Hikmah Kyai Abdan dari sebuah majelis taklim bersahaja hingga menjelma menjadi pusat peradaban pendidikan terpadu di kawasan Magelang."
+                    },
+                    "profil_stat_tahun": {
+                        "label": "Statistik Tahun",
+                        "type": "text",
+                        "desc": "",
+                        "default": "19+ Tahun Pengabdian"
+                    },
+                    "profil_stat_alumni": {
+                        "label": "Statistik Alumni",
+                        "type": "text",
+                        "desc": "",
+                        "default": "2000+ Alumni"
+                    },
+                    "profil_stat_desc": {
+                        "label": "Keterangan Statistik",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Telah melahirkan lebih dari 2.000 alumni yang kini mengabdi di berbagai penjuru nusantara dan mancanegara."
+                    }
+                }
+            },
+            "sejarah": {
+                "title": "📜 Sejarah & Napak Tilas",
+                "desc": "Ulasan perjalanan berdirinya pesantren.",
+                "fields": {
+                    "sejarah_tag": {
+                        "label": "Tag Sejarah",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Napak Tilas"
+                    },
+                    "sejarah_judul": {
+                        "label": "Judul Sejarah",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Tumbuh dari Ketulusan Niat Membangun Umat"
+                    },
+                    "sejarah_paragraf_1": {
+                        "label": "Paragraf Sejarah 1",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pondok Pesantren Darul Hikmah Kyai Abdan berakar dari pengajian halaqah kitab kuning bersahaja di kediaman Kyai Abdan. Melihat besarnya antusiasme generasi muda untuk mendalami agama sekaligus kebutuhan akan sekolah formal berkualitas, pesantren ini secara bertahap mendirikan jenjang madrasah berkesinambungan."
+                    },
+                    "sejarah_paragraf_2": {
+                        "label": "Paragraf Sejarah 2",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Prinsip dasar yang diwariskan adalah: \"Al-Muhafazhotu 'alal qodimis sholih, wal akhdzu bil jadidil ashlah\" — senantiasa memelihara tradisi lama yang baik serta terbuka mengambil hal-hal baru yang lebih maslahat bagi kemajuan peradaban Islam."
+                    },
+                    "sejarah_foto": {
+                        "label": "Foto Dokumentasi Sejarah",
+                        "type": "image",
+                        "desc": "",
+                        "default": "https://images.unsplash.com/photo-1582650893096-7a7182fb06df?auto=format&fit=crop&q=80&w=800"
+                    }
+                }
+            },
+            "milestones": {
+                "title": "🚩 Tonggak Perjalanan Lembaga (Milestones)",
+                "desc": "Tahapan penting ekspansi pesantren dari tahun ke tahun.",
+                "fields": {
+                    "milestones_judul": {
+                        "label": "Judul Milestones",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Tonggak Perjalanan Lembaga (Milestones)"
+                    },
+                    "ms_1_tahun": {
+                        "label": "Milestone 1: Tahun",
+                        "type": "text",
+                        "desc": "",
+                        "default": "2005"
+                    },
+                    "ms_1_judul": {
+                        "label": "Milestone 1: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Peletakan Batu Pertama"
+                    },
+                    "ms_1_desc": {
+                        "label": "Milestone 1: Keterangan",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pendirian asrama pertama dan pembukaan halaqah pengajian kitab turats oleh Kyai Abdan."
+                    },
+                    "ms_2_tahun": {
+                        "label": "Milestone 2: Tahun",
+                        "type": "text",
+                        "desc": "",
+                        "default": "2010"
+                    },
+                    "ms_2_judul": {
+                        "label": "Milestone 2: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Integrasi PAUD & Madrasah"
+                    },
+                    "ms_2_desc": {
+                        "label": "Milestone 2: Keterangan",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pembukaan unit formal PAUD Qu ABC Elrahma dan MI Al-Qur'an untuk pendidikan usia dini dan dasar."
+                    },
+                    "ms_3_tahun": {
+                        "label": "Milestone 3: Tahun",
+                        "type": "text",
+                        "desc": "",
+                        "default": "2018"
+                    },
+                    "ms_3_judul": {
+                        "label": "Milestone 3: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Ekspansi MTs & MA Progresif"
+                    },
+                    "ms_3_desc": {
+                        "label": "Milestone 3: Keterangan",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pembangunan kampus terpadu MTs YASPI Pakis dan MA Progresif berbasis riset dan kitab kuning."
+                    },
+                    "ms_4_tahun": {
+                        "label": "Milestone 4: Tahun",
+                        "type": "text",
+                        "desc": "",
+                        "default": "2024 - Sekarang"
+                    },
+                    "ms_4_judul": {
+                        "label": "Milestone 4: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Kampus FAI & Menuju SMK Modern"
+                    },
+                    "ms_4_desc": {
+                        "label": "Milestone 4: Keterangan",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Kemitraan perguruan tinggi program S1-S2 FAI UNDARIS dan persiapan peluncuran SMK Berbasis Industri 4.0."
+                    }
+                }
+            },
+            "visimisi": {
+                "title": "🎯 Visi & Misi Lembaga",
+                "desc": "Visi utama dan 4 pilar misi penyelenggaraan pesantren.",
+                "fields": {
+                    "visi_judul": {
+                        "label": "Judul Visi",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Visi Utama Pesantren"
+                    },
+                    "visi_teks": {
+                        "label": "Teks Visi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Menjadi pusat peradaban pendidikan Islam terkemuka yang mencetak kader ulama, intelektual muslim, dan cendekiawan berkarakter Qur'ani, berakhlaqul karimah, serta berdaya saing global."
+                    },
+                    "misi_judul": {
+                        "label": "Judul Misi",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Misi Penyelenggaraan Lembaga"
+                    },
+                    "misi_1": {
+                        "label": "Misi 1",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Menyelenggarakan kajian kitab kuning salafiyah bersanad dengan metode pemahaman yang komprehensif."
+                    },
+                    "misi_2": {
+                        "label": "Misi 2",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Membimbing program tahfidzul Qur'an mutqin 30 juz yang berakar pada ketepatan tajwid dan fashahah."
+                    },
+                    "misi_3": {
+                        "label": "Misi 3",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Mengintegrasikan keunggulan kurikulum sains, matematika, bahasa asing (Arab-Inggris), dan teknologi informasi."
+                    },
+                    "misi_4": {
+                        "label": "Misi 4",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Membina kemandirian, adab santri, dan kepekaan sosial melalui kehidupan berasrama 24 jam penuh keteladanan."
+                    }
+                }
+            },
+            "pengasuh": {
+                "title": "👳 Dewan Pengasuh & Masyayikh",
+                "desc": "Profil para kiai dan nyai pendiri serta pengasuh pesantren.",
+                "fields": {
+                    "pengasuh_judul": {
+                        "label": "Judul Dewan Pengasuh",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Dewan Pengasuh & Masyayikh"
+                    },
+                    "pengasuh_desc": {
+                        "label": "Deskripsi Pengasuh",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Para kiai dan ustadz yang dengan penuh keikhlasan membimbing, mengayomi, dan mentarbiyah santri lahir dan batin."
+                    },
+                    "tokoh_1_nama": {
+                        "label": "Tokoh 1: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "KH. Abdan Syakur"
+                    },
+                    "tokoh_1_peran": {
+                        "label": "Tokoh 1: Jabatan / Peran",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Pendiri & Pengasuh Utama"
+                    },
+                    "tokoh_1_pesan": {
+                        "label": "Tokoh 1: Nasihat / Dawuh",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Ikhlaslah dalam menuntut ilmu. Ilmu yang berkah bukan sekadar yang dihafal di lisan, melainkan yang meresap ke dalam dada dan mewujud dalam akhlak mulia kepada sesama."
+                    },
+                    "tokoh_1_foto": {
+                        "label": "Tokoh 1: Foto",
+                        "type": "image",
+                        "desc": "",
+                        "default": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&q=80&w=400"
+                    },
+                    "tokoh_2_nama": {
+                        "label": "Tokoh 2: Nama",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Nyai Hj. Siti Khadijah"
+                    },
+                    "tokoh_2_peran": {
+                        "label": "Tokoh 2: Jabatan / Peran",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Pengasuh Asrama Putri & Tahfidz"
+                    },
+                    "tokoh_2_pesan": {
+                        "label": "Tokoh 2: Nasihat / Dawuh",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Menghafal Al-Qur'an adalah menjaga titipan Allah di dalam kalbu. Rawatlah dengan muraja'ah istiqomah dan kesucian hati setiap detik."
+                    },
+                    "tokoh_2_foto": {
+                        "label": "Tokoh 2: Foto",
+                        "type": "image",
+                        "desc": "",
+                        "default": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400"
+                    }
+                }
+            },
+            "legalitas": {
+                "title": "🏛️ Legalitas & Izin Operasional",
+                "desc": "Nomor izin Kemenag, NSPP, dan akreditasi lembaga.",
+                "fields": {
+                    "legal_nspp_nomor": {
+                        "label": "Nomor Statistik Pesantren (NSPP)",
+                        "type": "text",
+                        "desc": "",
+                        "default": "NSPP: 510033080123"
+                    },
+                    "legal_kemenag_nomor": {
+                        "label": "SK Izin Operasional Kemenag",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Kd.11.08/5/PP.00.7/1420/2005"
+                    },
+                    "legal_status_nomor": {
+                        "label": "Status Akreditasi Lembaga",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Terakreditasi \"A\" Unggul BAN-SM / Kemenag RI"
+                    },
+                    "legal_akta_nomor": {
+                        "label": "Akta Kemenkumham Yayasan",
+                        "type": "text",
+                        "desc": "",
+                        "default": "AHU-0012345.AH.01.04.Tahun 2005"
+                    }
+                }
+            }
+        }
+    },
+    "pengaturan-pendidikan": {
+        "title": "Pengaturan Halaman Pendidikan & Kurikulum",
+        "icon": "dashicons-welcome-learn-more",
+        "sections": {
+            "hero": {
+                "title": "🌟 Header Pendidikan",
+                "desc": "Banner atas halaman Pendidikan.",
+                "fields": {
+                    "pendidikan_hero_badge": {
+                        "label": "Badge Header",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Integrasi Keilmuan Holistik"
+                    },
+                    "pendidikan_hero_judul": {
+                        "label": "Judul Header",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Sinergi Kurikulum Nasional & <span class=\"text-gradient-gold\">Kitab Salaf</span>"
+                    },
+                    "pendidikan_hero_desc": {
+                        "label": "Deskripsi Header",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Menyelenggarakan pendidikan formal berjenjang dari usia dini hingga perguruan tinggi dengan pembekalan sains, riset ilmiah, dan kajian kitab turats bersanad."
+                    }
+                }
+            },
+            "filosofi": {
+                "title": "📐 Filosofi & 3 Pilar Kurikulum",
+                "desc": "Prinsip desain kurikulum dan 3 pilar utama.",
+                "fields": {
+                    "filosofi_tag": {
+                        "label": "Tag Filosofi",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Desain Pembelajaran"
+                    },
+                    "filosofi_judul": {
+                        "label": "Judul Filosofi",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Tiga Pilar Integrasi Pendidikan Formal"
+                    },
+                    "filosofi_desc": {
+                        "label": "Deskripsi Filosofi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pesantren kami tidak mempertentangkan ilmu agama dan ilmu umum, melainkan mendudukkan keduanya sebagai satu kesatuan wahyu dan akal yang saling menyempurnakan."
+                    },
+                    "kurikulum_1_judul": {
+                        "label": "Pilar 1: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Kurikulum Merdeka Kemenag"
+                    },
+                    "kurikulum_1_desc": {
+                        "label": "Pilar 1: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Mengembangkan nalar kritis, kemampuan problem solving, dan capaian akademik berstandar nasional."
+                    },
+                    "kurikulum_2_judul": {
+                        "label": "Pilar 2: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Sains & Teknologi Komputasi"
+                    },
+                    "kurikulum_2_desc": {
+                        "label": "Pilar 2: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pembekalan logika algoritma, riset bioteknologi dasar, laboratorium komputer, dan literasi digital."
+                    },
+                    "kurikulum_3_judul": {
+                        "label": "Pilar 3: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Bilingual Environment"
+                    },
+                    "kurikulum_3_desc": {
+                        "label": "Pilar 3: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pembiasaan percakapan harian Bahasa Arab dan Inggris guna membuka peluang studi ke mancanegara."
+                    }
+                }
+            },
+            "jenjang_showcase": {
+                "title": "🎓 Showcase 5 Satuan Pendidikan di Halaman Pendidikan",
+                "desc": "Atur foto, judul, deskripsi, dan poin keunggulan masing-masing jenjang di halaman Pendidikan.",
+                "fields": {
+                    "pend_paud_judul": {
+                        "label": "PAUD: Judul Card",
+                        "type": "text",
+                        "default": "Fondasi Karakter, Kreativitas & Cinta Al-Qur'an Sejak Dini"
+                    },
+                    "pend_paud_desc": {
+                        "label": "PAUD: Deskripsi Card",
+                        "type": "textarea",
+                        "default": "Masa keemasan (golden age) adalah periode paling krusial dalam pembentukan fitrah anak. Melalui pendekatan learning by playing yang bernafaskan nilai-nilai Qur'ani, anak-anak diajak bersosialisasi, melatih motorik, dan terbiasa dengan lantunan ayat suci."
+                    },
+                    "pend_paud_img": {
+                        "label": "PAUD: Foto Kegiatan",
+                        "type": "image",
+                        "default": "https://images.unsplash.com/photo-1587691592099-24045742c181?auto=format&fit=crop&q=80&w=800"
+                    },
+                    "pend_mi_judul": {
+                        "label": "MI: Judul Card",
+                        "type": "text",
+                        "default": "Integrasi Kurikulum Madrasah & Tahfidz Mutqin Dasar"
+                    },
+                    "pend_mi_desc": {
+                        "label": "MI: Deskripsi Card",
+                        "type": "textarea",
+                        "default": "Pendidikan dasar yang kokoh adalah penentu kecerdasan anak di masa depan. MI Al-Qur'an memadukan standar sains dan matematika nasional dengan penempaan membaca Al-Qur'an tartil metode Ummi dan hafalan Juz 30."
+                    },
+                    "pend_mi_img": {
+                        "label": "MI: Foto Kegiatan",
+                        "type": "image",
+                        "default": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&q=80&w=800"
+                    },
+                    "pend_mts_judul": {
+                        "label": "MTs: Judul Card",
+                        "type": "text",
+                        "default": "Transisi Emas Menuju Pribadi Cendekia & Berakhlaqul Karimah"
+                    },
+                    "pend_mts_desc": {
+                        "label": "MTs: Deskripsi Card",
+                        "type": "textarea",
+                        "default": "MTs YASPI Pakis mengantarkan santri remaja melalui fase krusial dengan penguatan akidah, nalar sains, penguasaan bahasa bilingual Arab-Inggris, dan pembiasaan shalat berjamaah serta diniyah malam."
+                    },
+                    "pend_mts_img": {
+                        "label": "MTs: Foto Kegiatan",
+                        "type": "image",
+                        "default": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=800"
+                    },
+                    "pend_ma_judul": {
+                        "label": "MA: Judul Card",
+                        "type": "text",
+                        "default": "Puncak Penguasaan Turats & Gerbang Menembus Kampus Impian"
+                    },
+                    "pend_ma_desc": {
+                        "label": "MA: Deskripsi Card",
+                        "type": "textarea",
+                        "default": "MA Progresif memadukan kedalaman kajian kitab kuning tingkat takhasus dengan persiapan intensif UTBK, SNBT, dan beasiswa perguruan tinggi ternama baik di dalam negeri maupun Timur Tengah dan Eropa."
+                    },
+                    "pend_ma_img": {
+                        "label": "MA: Foto Kegiatan",
+                        "type": "image",
+                        "default": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800"
+                    },
+                    "pend_kampus_judul": {
+                        "label": "Kampus S1/S2: Judul Card",
+                        "type": "text",
+                        "default": "Tridharma Perguruan Tinggi Islam & Pengabdian Masyarakat"
+                    },
+                    "pend_kampus_desc": {
+                        "label": "Kampus S1/S2: Deskripsi Card",
+                        "type": "textarea",
+                        "default": "Perkuliahan Fakultas Agama Islam UNDARIS kampus mitra pesantren menyelenggarakan studi sarjana dan pascasarjana untuk mencetak pendidik, praktisi hukum Islam, dan cendekiawan muslim berintegritas tinggi."
+                    },
+                    "pend_kampus_img": {
+                        "label": "Kampus S1/S2: Foto Kegiatan",
+                        "type": "image",
+                        "default": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800"
+                    }
+                }
+            }
+        }
+    },
+    "pengaturan-pesantren": {
+        "title": "Pengaturan Halaman Kehidupan Pesantren",
+        "icon": "dashicons-building",
+        "sections": {
+            "hero": {
+                "title": "🌟 Header Kepesantrenan",
+                "desc": "Banner atas halaman Kehidupan Pesantren.",
+                "fields": {
+                    "pesantren_hero_badge": {
+                        "label": "Badge Header",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Lembaga Diniyah & Kepengasuhan 24 Jam"
+                    },
+                    "pesantren_hero_judul": {
+                        "label": "Judul Header",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Merawat Tradisi Salaf, Menempa Generasi <span class=\"text-gradient-gold\">Tafaqquh Fiddin</span>"
+                    },
+                    "pesantren_hero_desc": {
+                        "label": "Deskripsi Header",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Pondok Pesantren Darul Hikmah Kyai Abdan memadukan kedisiplinan hidup mandiri di asrama dengan bimbingan rohani intensif sepanjang waktu."
+                    },
+                    "pesantren_sanad_badge": {
+                        "label": "Badge Sanad",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Sanad Keilmuan"
+                    },
+                    "pesantren_sanad_judul": {
+                        "label": "Judul Sanad",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Bersambung ke Ulama Salaf"
+                    },
+                    "pesantren_sanad_desc": {
+                        "label": "Deskripsi Sanad",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Kajian kitab kuning menggunakan metode mutala'ah dan sanad keilmuan yang jelas hingga penyusun kitab (muallif)."
+                    }
+                }
+            },
+            "metode": {
+                "title": "📖 Metode Pembelajaran Kitab Turats",
+                "desc": "Tiga metode khas pesantren (Sorogan, Bandongan, Bahtsul Masail).",
+                "fields": {
+                    "metode_tag": {
+                        "label": "Tag Bagian",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Tradisi Turats"
+                    },
+                    "metode_judul": {
+                        "label": "Judul Metode",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Metode Pembelajaran Kitab Salaf"
+                    },
+                    "metode_desc": {
+                        "label": "Deskripsi Metode",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Kombinasi metode sorogan, bandongan, dan musyawarah bahtsul masail untuk memastikan santri menguasai gramatika dan pemahaman kontekstual."
+                    },
+                    "metode_1_judul": {
+                        "label": "Metode 1: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Metode Sorogan"
+                    },
+                    "metode_1_desc": {
+                        "label": "Metode 1: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Santri membaca teks kitab kuning kata per kata langsung di hadapan ustadz pengampu untuk menguji akurasi qira'ah."
+                    },
+                    "metode_1_capaian": {
+                        "label": "Metode 1: Capaian",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Akurasi harakat, tarkib i'rab, dan fashahah pengucapan kalimat bahasa Arab."
+                    },
+                    "metode_2_judul": {
+                        "label": "Metode 2: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Metode Bandongan (Wetonan)"
+                    },
+                    "metode_2_desc": {
+                        "label": "Metode 2: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Kiai membacakan, menerjemahkan, dan menjelaskan isi kitab secara klasikal sementara santri mencatat makna gandul."
+                    },
+                    "metode_2_capaian": {
+                        "label": "Metode 2: Capaian",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Khatam kitab muktabarah dan wawasan fiqih lintas madzhab."
+                    },
+                    "metode_3_judul": {
+                        "label": "Metode 3: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Musyawarah & Bahtsul Masail"
+                    },
+                    "metode_3_desc": {
+                        "label": "Metode 3: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Forum diskusi ilmiah antarsantri untuk membahas kasus-kasus hukum Islam kontemporer berdasarkan rujukan kitab salaf."
+                    },
+                    "metode_3_capaian": {
+                        "label": "Metode 3: Capaian",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Daya nalar kritis, keterbukaan argumen, dan ketepatan ibarat rujukan hukum."
+                    }
+                }
+            },
+            "tahfidz": {
+                "title": "📗 Tahfidzul Qur'an Terpadu",
+                "desc": "Program hafalan Al-Qur'an 30 juz dan tahapan pembinaannya.",
+                "fields": {
+                    "tahfidz_judul": {
+                        "label": "Judul Program Tahfidz",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Lembaga Tahfidzul Qur'an Terpadu"
+                    },
+                    "tahfidz_desc": {
+                        "label": "Deskripsi Program",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Program tahfidz dirancang fleksibel menyesuaikan minat santri, mulai dari program juz 30 mutqin hingga takhasus 30 juz."
+                    },
+                    "tahfidz_1_judul": {
+                        "label": "Tahapan 1: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Tahsin & Makharijul Huruf"
+                    },
+                    "tahfidz_1_desc": {
+                        "label": "Tahapan 1: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Matrikulasi perbaikan bacaan sesuai kaidah tajwid sebelum santri memulai menambah hafalan baru."
+                    },
+                    "tahfidz_2_judul": {
+                        "label": "Tahapan 2: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Ziyadah Hafalan Baru"
+                    },
+                    "tahfidz_2_desc": {
+                        "label": "Tahapan 2: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Setoran hafalan baru setiap ba'da shubuh dengan target terukur sesuai kemampuan santri."
+                    },
+                    "tahfidz_3_judul": {
+                        "label": "Tahapan 3: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Takrir / Muraja'ah Terjadwal"
+                    },
+                    "tahfidz_3_desc": {
+                        "label": "Tahapan 3: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Mengulang hafalan yang telah disetor agar mutqin dan tidak mudah lupa di hadapan musyrif."
+                    },
+                    "tahfidz_4_judul": {
+                        "label": "Tahapan 4: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Tasmi' Akbar & Sanad Muttashil"
+                    },
+                    "tahfidz_4_desc": {
+                        "label": "Tahapan 4: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Ujian tasmi' sekali duduk bagi santri tiap kelipatan 5 juz hingga wisuda hafidz 30 juz."
+                    }
+                }
+            },
+            "ritme_santri": {
+                "title": "⏰ 24 Jam Ritme Dinamika Santri",
+                "desc": "Atur 6 jadwal pembiasaan harian santri di asrama pesantren.",
+                "fields": {
+                    "ritme_1_waktu": {
+                        "label": "Jadwal 1: Waktu",
+                        "type": "text",
+                        "default": "03.30 - 05.00"
+                    },
+                    "ritme_1_judul": {
+                        "label": "Jadwal 1: Judul Aktivitas",
+                        "type": "text",
+                        "default": "Qiyamul Lail & Subuh"
+                    },
+                    "ritme_1_desc": {
+                        "label": "Jadwal 1: Deskripsi",
+                        "type": "textarea",
+                        "default": "Bangun malam, Shalat Tahajud, istighfar, Shalat Subuh berjama'ah dilanjutkan wirid Ratib al-Attas."
+                    },
+                    "ritme_2_waktu": {
+                        "label": "Jadwal 2: Waktu",
+                        "type": "text",
+                        "default": "05.00 - 06.30"
+                    },
+                    "ritme_2_judul": {
+                        "label": "Jadwal 2: Judul Aktivitas",
+                        "type": "text",
+                        "default": "Halaqah Diniyah Pagi"
+                    },
+                    "ritme_2_desc": {
+                        "label": "Jadwal 2: Deskripsi",
+                        "type": "textarea",
+                        "default": "Setoran tahfidz Al-Qur'an, sorogan kitab kuning pagi, dilanjutkan sarapan bersama dan piket asrama."
+                    },
+                    "ritme_3_waktu": {
+                        "label": "Jadwal 3: Waktu",
+                        "type": "text",
+                        "default": "07.00 - 13.30"
+                    },
+                    "ritme_3_judul": {
+                        "label": "Jadwal 3: Judul Aktivitas",
+                        "type": "text",
+                        "default": "Pendidikan Formal"
+                    },
+                    "ritme_3_desc": {
+                        "label": "Jadwal 3: Deskripsi",
+                        "type": "textarea",
+                        "default": "Kegiatan belajar mengajar kurikulum nasional di gedung sekolah (MI, MTs, MA, atau perkuliahan S1/S2)."
+                    },
+                    "ritme_4_waktu": {
+                        "label": "Jadwal 4: Waktu",
+                        "type": "text",
+                        "default": "15.30 - 17.00"
+                    },
+                    "ritme_4_judul": {
+                        "label": "Jadwal 4: Judul Aktivitas",
+                        "type": "text",
+                        "default": "Diniyah Sore & Olahraga"
+                    },
+                    "ritme_4_desc": {
+                        "label": "Jadwal 4: Deskripsi",
+                        "type": "textarea",
+                        "default": "Kajian kitab fiqih sore, latihan olahraga santri, pencak silat pagar nusa, dan ekstrakurikuler."
+                    },
+                    "ritme_5_waktu": {
+                        "label": "Jadwal 5: Waktu",
+                        "type": "text",
+                        "default": "18.00 - 19.30"
+                    },
+                    "ritme_5_judul": {
+                        "label": "Jadwal 5: Judul Aktivitas",
+                        "type": "text",
+                        "default": "Maghrib, Ratib & Wetonan Kiai"
+                    },
+                    "ritme_5_desc": {
+                        "label": "Jadwal 5: Deskripsi",
+                        "type": "textarea",
+                        "default": "Shalat Maghrib berjamaah, pembacaan Ratibul Haddad, dan pengajian kitab besar yang diampu langsung oleh Pengasuh Pesantren."
+                    },
+                    "ritme_6_waktu": {
+                        "label": "Jadwal 6: Waktu",
+                        "type": "text",
+                        "default": "20.00 - 22.00"
+                    },
+                    "ritme_6_judul": {
+                        "label": "Jadwal 6: Judul Aktivitas",
+                        "type": "text",
+                        "default": "Musyawarah & Belajar Malam"
+                    },
+                    "ritme_6_desc": {
+                        "label": "Jadwal 6: Deskripsi",
+                        "type": "textarea",
+                        "default": "Bahtsul masail, takrar hafalan nadzom alfiyah, belajar mandiri terarah didampingi ustadz kamar, dan istirahat malam."
+                    }
+                }
+            },
+            "kurikulum_kitab": {
+                "title": "📚 Kurikulum Diniyah & Kajian Kitab Turats",
+                "desc": "Atur judul bagian, deskripsi, dan 6 disiplin ilmu kajian kitab kuning santri.",
+                "fields": {
+                    "pesantren_kitab_tag": {
+                        "label": "Tag Bagian",
+                        "type": "text",
+                        "default": "Kurikulum Diniyah Berjenjang"
+                    },
+                    "pesantren_kitab_judul": {
+                        "label": "Judul Bagian",
+                        "type": "text",
+                        "default": "Kitab-Kitab Turats yang Dipelajari"
+                    },
+                    "pesantren_kitab_desc": {
+                        "label": "Deskripsi Bagian",
+                        "type": "textarea",
+                        "default": "Disusun bertahap dari tingkat Ibtidaiyah (Dasar), Wustho (Menengah), hingga Ulya (Tinggi) berpedoman pada kurikulum madrasah salafiyah."
+                    },
+                    "kitab_1_judul": {
+                        "label": "Kitab 1: Judul Bidang",
+                        "type": "text",
+                        "default": "Al-Qur'an & Tajwid"
+                    },
+                    "kitab_1_sub": {
+                        "label": "Kitab 1: Subjudul",
+                        "type": "text",
+                        "default": "Disiplin Fashohah"
+                    },
+                    "kitab_1_desc": {
+                        "label": "Kitab 1: Deskripsi",
+                        "type": "textarea",
+                        "default": "Pembinaan tahsinul qira'ah talaqqi, makhorijul huruf, dan pemahaman kaidah tajwid bersanad."
+                    },
+                    "kitab_1_buku": {
+                        "label": "Kitab 1: Daftar Kitab (Pisahkan dengan koma)",
+                        "type": "text",
+                        "default": "Tuhfatul Athfal, Al-Jazariyyah, Gharib Al-Qur'an"
+                    },
+                    "kitab_2_judul": {
+                        "label": "Kitab 2: Judul Bidang",
+                        "type": "text",
+                        "default": "Fiqih & Ushul Fiqih"
+                    },
+                    "kitab_2_sub": {
+                        "label": "Kitab 2: Subjudul",
+                        "type": "text",
+                        "default": "Pedoman Amaliyah"
+                    },
+                    "kitab_2_desc": {
+                        "label": "Kitab 2: Deskripsi",
+                        "type": "textarea",
+                        "default": "Pengkajian hukum ibadah, muamalah, munakahat, dan faraidh madzhab Syafi'iyyah dari dasar hingga kajian perbandingan."
+                    },
+                    "kitab_2_buku": {
+                        "label": "Kitab 2: Daftar Kitab (Pisahkan dengan koma)",
+                        "type": "text",
+                        "default": "Safinatun Naja, Fathul Qorib, Fathul Mu'in"
+                    },
+                    "kitab_3_judul": {
+                        "label": "Kitab 3: Judul Bidang",
+                        "type": "text",
+                        "default": "Aqidah & Akhlak"
+                    },
+                    "kitab_3_sub": {
+                        "label": "Kitab 3: Subjudul",
+                        "type": "text",
+                        "default": "Ahlussunnah wal Jama'ah"
+                    },
+                    "kitab_3_desc": {
+                        "label": "Kitab 3: Deskripsi",
+                        "type": "textarea",
+                        "default": "Penanaman aqidah Asy'ariyah dan Maturidiyah serta tazkiyatun nafs berdasarkan tuntunan tasawuf Imam Al-Ghazali."
+                    },
+                    "kitab_3_buku": {
+                        "label": "Kitab 3: Daftar Kitab (Pisahkan dengan koma)",
+                        "type": "text",
+                        "default": "'Aqidatul Awam, Taisirul Khalaq, Bidayatul Hidayah"
+                    },
+                    "kitab_4_judul": {
+                        "label": "Kitab 4: Judul Bidang",
+                        "type": "text",
+                        "default": "Nahwu & Shorof"
+                    },
+                    "kitab_4_sub": {
+                        "label": "Kitab 4: Subjudul",
+                        "type": "text",
+                        "default": "Kunci Membaca Kitab"
+                    },
+                    "kitab_4_desc": {
+                        "label": "Kitab 4: Deskripsi",
+                        "type": "textarea",
+                        "default": "Penguasaan kaidah gramatika bahasa Arab agar santri mampu membaca kitab gundul secara fasih dan benar."
+                    },
+                    "kitab_4_buku": {
+                        "label": "Kitab 4: Daftar Kitab (Pisahkan dengan koma)",
+                        "type": "text",
+                        "default": "Al-Jurumiyah, Al-Amtsilah At-Tashrifiyah, Alfiyah Ibnu Malik"
+                    },
+                    "kitab_5_judul": {
+                        "label": "Kitab 5: Judul Bidang",
+                        "type": "text",
+                        "default": "Hadits & Mustholah"
+                    },
+                    "kitab_5_sub": {
+                        "label": "Kitab 5: Subjudul",
+                        "type": "text",
+                        "default": "Kajian Sunnah Nabawiyah"
+                    },
+                    "kitab_5_desc": {
+                        "label": "Kitab 5: Deskripsi",
+                        "type": "textarea",
+                        "default": "Penanaman kecintaan pada sunnah Rasulullah SAW melalui riwayat hadits shahih dan metodologi kritik sanad."
+                    },
+                    "kitab_5_buku": {
+                        "label": "Kitab 5: Daftar Kitab (Pisahkan dengan koma)",
+                        "type": "text",
+                        "default": "Arba'in Nawawiyah, Bulughul Maram, Shahih Al-Bukhari"
+                    },
+                    "kitab_6_judul": {
+                        "label": "Kitab 6: Judul Bidang",
+                        "type": "text",
+                        "default": "Tarikh & Peradaban"
+                    },
+                    "kitab_6_sub": {
+                        "label": "Kitab 6: Subjudul",
+                        "type": "text",
+                        "default": "Inspirasi Perjuangan Salaf"
+                    },
+                    "kitab_6_desc": {
+                        "label": "Kitab 6: Deskripsi",
+                        "type": "textarea",
+                        "default": "Kajian sirah nabawiyah, khulafaur rasyidin, dan sejarah keemasan ulama nusantara serta dunia Islam."
+                    },
+                    "kitab_6_buku": {
+                        "label": "Kitab 6: Daftar Kitab (Pisahkan dengan koma)",
+                        "type": "text",
+                        "default": "Khulashoh Nurul Yaqin, Tarikh Tasyri', Sirah Nabawiyah"
+                    }
+                }
+            },
+            "asrama_fasilitas": {
+                "title": "🏡 Asrama & Fasilitas Lingkungan Santri",
+                "desc": "Kelola informasi kenyamanan asrama dan fasilitas penunjang santri mukim 24 jam.",
+                "fields": {
+                    "pesantren_asrama_tag": {
+                        "label": "Tag Bagian",
+                        "type": "text",
+                        "default": "Asrama & Fasilitas"
+                    },
+                    "pesantren_asrama_judul": {
+                        "label": "Judul Bagian",
+                        "type": "text",
+                        "default": "Kenyamanan & Keamanan Lingkungan Santri"
+                    },
+                    "pesantren_asrama_desc": {
+                        "label": "Deskripsi Bagian",
+                        "type": "textarea",
+                        "default": "Fasilitas penunjang asrama yang bersih, representatif, dan aman dengan penjagaan ustadz/ustadzah pendamping 24 jam."
+                    },
+                    "asrama_1_judul": {
+                        "label": "Fasilitas 1: Judul",
+                        "type": "text",
+                        "default": "Asrama Putra & Putri Terpisah"
+                    },
+                    "asrama_1_desc": {
+                        "label": "Fasilitas 1: Deskripsi",
+                        "type": "textarea",
+                        "default": "Kompleks asrama terpisah dengan pengawasan ketat, kamar berventilasi baik, dan ranjang representatif."
+                    },
+                    "asrama_2_judul": {
+                        "label": "Fasilitas 2: Judul",
+                        "type": "text",
+                        "default": "Dapur Santri Higienis"
+                    },
+                    "asrama_2_desc": {
+                        "label": "Fasilitas 2: Deskripsi",
+                        "type": "textarea",
+                        "default": "Penyediaan menu makan 3 kali sehari yang terjaga kebersihan, gizi seimbang, dan kehalalan bahan makanan."
+                    },
+                    "asrama_3_judul": {
+                        "label": "Fasilitas 3: Judul",
+                        "type": "text",
+                        "default": "Poskestren Terpadu"
+                    },
+                    "asrama_3_desc": {
+                        "label": "Fasilitas 3: Deskripsi",
+                        "type": "textarea",
+                        "default": "Pos Kesehatan Pesantren yang siap melayani santri sakit dengan tenaga medis dan obat-obatan esensial."
+                    },
+                    "asrama_4_judul": {
+                        "label": "Fasilitas 4: Judul",
+                        "type": "text",
+                        "default": "Keamanan & CCTV 24 Jam"
+                    },
+                    "asrama_4_desc": {
+                        "label": "Fasilitas 4: Deskripsi",
+                        "type": "textarea",
+                        "default": "Sistem keamanan gerbang tertutup, pengawasan CCTV terpadu, dan aturan izin keluar yang sangat ketat."
+                    }
+                }
+            }
+        }
+    },
+    "pengaturan-biaya": {
+        "title": "Pengaturan Halaman Biaya & Beasiswa",
+        "icon": "dashicons-money-alt",
+        "sections": {
+            "hero": {
+                "title": "🌟 Header Biaya & Komitmen Transparansi",
+                "desc": "Informasi pengantar investasi pendidikan dan hotline konsultasi.",
+                "fields": {
+                    "biaya_hero_badge": {
+                        "label": "Badge Header",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Transparansi & Akuntabilitas TA 2026/2027"
+                    },
+                    "biaya_hero_judul": {
+                        "label": "Judul Header",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Investasi Pendidikan & <span class=\"text-gradient-gold\">Komitmen Amanah</span>"
+                    },
+                    "biaya_hero_desc": {
+                        "label": "Deskripsi Header",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Biaya terpadu, rasional, dan transparan untuk mendukung fasilitas terbaik, konsumsi bergizi, dan pembinaan santri 24 jam."
+                    },
+                    "biaya_highlight_judul": {
+                        "label": "Judul Jaminan Transparansi",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Jaminan Tanpa Biaya Tersembunyi"
+                    },
+                    "biaya_highlight_desc": {
+                        "label": "Keterangan Jaminan",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Semua komponen seragam, kitab, ujian semester, hingga biaya makan 3 kali sehari sudah terinci secara jelas sejak awal pendaftaran."
+                    },
+                    "biaya_wa_konsultasi": {
+                        "label": "Nomor WA Konsultasi Keuangan",
+                        "type": "text",
+                        "desc": "Nomor WhatsApp bendahara (format 6285...)",
+                        "default": "6285727221118"
+                    }
+                }
+            },
+            "biaya_usp": {
+                "title": "💎 3 Pilar Transparansi Biaya (USP Bar)",
+                "desc": "Tiga kartu keunggulan biaya di bawah hero halaman Biaya Pendidikan.",
+                "fields": {
+                    "biaya_usp_1_judul": {
+                        "label": "Pilar 1: Judul",
+                        "type": "text",
+                        "desc": "Judul keunggulan 1",
+                        "default": "Rincian Transparan"
+                    },
+                    "biaya_usp_1_sub": {
+                        "label": "Pilar 1: Subjudul",
+                        "type": "text",
+                        "desc": "Subjudul keunggulan 1",
+                        "default": "Tidak Ada Pungutan Terselubung"
+                    },
+                    "biaya_usp_1_desc": {
+                        "label": "Pilar 1: Penjelasan",
+                        "type": "textarea",
+                        "desc": "Deskripsi keunggulan 1",
+                        "default": "Rincian biaya masuk dan syahriyah dipublikasikan secara terbuka kepada wali santri sejak awal. Tidak ada biaya ujian susulan atau iuran mendadak di tengah semester."
+                    },
+                    "biaya_usp_2_judul": {
+                        "label": "Pilar 2: Judul",
+                        "type": "text",
+                        "desc": "Judul keunggulan 2",
+                        "default": "All-In Boarding System"
+                    },
+                    "biaya_usp_2_sub": {
+                        "label": "Pilar 2: Subjudul",
+                        "type": "text",
+                        "desc": "Subjudul keunggulan 2",
+                        "default": "Asrama + Makan 3x Sehari"
+                    },
+                    "biaya_usp_2_desc": {
+                        "label": "Pilar 2: Penjelasan",
+                        "type": "textarea",
+                        "desc": "Deskripsi keunggulan 2",
+                        "default": "Iuran bulanan santri mukim telah mencakup tempat tinggal asrama lengkap, sarapan, makan siang, makan malam higienis, fasilitas kesehatan klinik pesantren, dan listrik air."
+                    },
+                    "biaya_usp_3_judul": {
+                        "label": "Pilar 3: Judul",
+                        "type": "text",
+                        "desc": "Judul keunggulan 3",
+                        "default": "Pembayaran Bertahap"
+                    },
+                    "biaya_usp_3_sub": {
+                        "label": "Pilar 3: Subjudul",
+                        "type": "text",
+                        "desc": "Subjudul keunggulan 3",
+                        "default": "Cicilan Ringan s/d 3 Tahap"
+                    },
+                    "biaya_usp_3_desc": {
+                        "label": "Pilar 3: Penjelasan",
+                        "type": "textarea",
+                        "desc": "Deskripsi keunggulan 3",
+                        "default": "Kami memahami kebutuhan orang tua. Biaya masuk (Uang Pangkal/Gedung) dapat diangsur secara bertahap hingga 3 kali pembayaran dalam 1 tahun ajaran pertama."
+                    }
+                }
+            },
+            "rincian_jenjang": {
+                "title": "💳 Nominal Biaya SPP & Masuk Tiap Jenjang",
+                "desc": "Atur nominal SPP bulanan dan Uang Pangkal/Masuk yang tampil pada kartu rincian jenjang dan tabel komparasi.",
+                "fields": {
+                    "biaya_paud_spp": {
+                        "label": "PAUD: SPP Bulanan",
+                        "type": "text",
+                        "desc": "Contoh: Rp 250.000",
+                        "default": "Rp 250.000"
+                    },
+                    "biaya_paud_masuk": {
+                        "label": "PAUD: Biaya Masuk Awal",
+                        "type": "text",
+                        "desc": "Contoh: Rp 2.200.000",
+                        "default": "Rp 2.200.000"
+                    },
+                    "biaya_mi_spp": {
+                        "label": "MI: SPP Bulanan",
+                        "type": "text",
+                        "desc": "Contoh: Rp 350.000",
+                        "default": "Rp 350.000"
+                    },
+                    "biaya_mi_masuk": {
+                        "label": "MI: Biaya Masuk Awal",
+                        "type": "text",
+                        "desc": "Contoh: Rp 4.500.000",
+                        "default": "Rp 4.500.000"
+                    },
+                    "biaya_mts_spp": {
+                        "label": "MTs: SPP All-In Bulanan (Mondok)",
+                        "type": "text",
+                        "desc": "Contoh: Rp 850.000",
+                        "default": "Rp 850.000"
+                    },
+                    "biaya_mts_masuk": {
+                        "label": "MTs: Biaya Masuk Awal",
+                        "type": "text",
+                        "desc": "Contoh: Rp 6.800.000",
+                        "default": "Rp 6.800.000"
+                    },
+                    "biaya_ma_spp": {
+                        "label": "MA: SPP All-In Bulanan (Mondok)",
+                        "type": "text",
+                        "desc": "Contoh: Rp 950.000",
+                        "default": "Rp 950.000"
+                    },
+                    "biaya_ma_masuk": {
+                        "label": "MA: Biaya Masuk Awal",
+                        "type": "text",
+                        "desc": "Contoh: Rp 7.500.000",
+                        "default": "Rp 7.500.000"
+                    },
+                    "biaya_smk_spp": {
+                        "label": "SMK: SPP All-In Bulanan (Mondok)",
+                        "type": "text",
+                        "desc": "Contoh: Rp 900.000",
+                        "default": "Rp 900.000"
+                    },
+                    "biaya_smk_masuk": {
+                        "label": "SMK: Biaya Masuk Awal",
+                        "type": "text",
+                        "desc": "Contoh: Rp 7.200.000",
+                        "default": "Rp 7.200.000"
+                    },
+                    "biaya_santri_spp": {
+                        "label": "Pesantren Saja: SPP Bulanan",
+                        "type": "text",
+                        "desc": "Contoh: Rp 700.000",
+                        "default": "Rp 700.000"
+                    },
+                    "biaya_santri_masuk": {
+                        "label": "Pesantren Saja: Biaya Masuk Awal",
+                        "type": "text",
+                        "desc": "Contoh: Rp 2.500.000",
+                        "default": "Rp 2.500.000"
+                    },
+                    "biaya_kuliah_spp": {
+                        "label": "S1 UNDARIS: Biaya per Semester",
+                        "type": "text",
+                        "desc": "Contoh: Rp 2.400.000",
+                        "default": "Rp 2.400.000"
+                    },
+                    "biaya_kuliah_masuk": {
+                        "label": "S1 UNDARIS: Biaya Masuk / Registrasi",
+                        "type": "text",
+                        "desc": "Contoh: Rp 2.000.000",
+                        "default": "Rp 2.000.000"
+                    }
+                }
+            },
+            "skema_cicilan": {
+                "title": "📅 Skema 3 Tahapan Cicilan Uang Pangkal",
+                "desc": "Atur 3 tahapan pembayaran uang masuk/pangkal.",
+                "fields": {
+                    "biaya_cicilan_1_judul": {
+                        "label": "Tahap 1: Judul",
+                        "type": "text",
+                        "default": "Tahap Pertama (50%)"
+                    },
+                    "biaya_cicilan_1_badge": {
+                        "label": "Tahap 1: Badge Waktu",
+                        "type": "text",
+                        "default": "Saat Daftar Ulang"
+                    },
+                    "biaya_cicilan_1_desc": {
+                        "label": "Tahap 1: Deskripsi",
+                        "type": "textarea",
+                        "default": "Dibayarkan saat konfirmasi penerimaan santri baru setelah dinyatakan lulus seleksi berkas & wawancara. Sudah mencakup seragam dan kitab 1 tahun."
+                    },
+                    "biaya_cicilan_1_batas": {
+                        "label": "Tahap 1: Batas Waktu",
+                        "type": "text",
+                        "default": "Batas: Maksimal 14 hari pasca kelulusan"
+                    },
+                    "biaya_cicilan_2_judul": {
+                        "label": "Tahap 2: Judul",
+                        "type": "text",
+                        "default": "Tahap Kedua (25%)"
+                    },
+                    "biaya_cicilan_2_badge": {
+                        "label": "Tahap 2: Badge Waktu",
+                        "type": "text",
+                        "default": "Bulan ke-3 Pembelajaran"
+                    },
+                    "biaya_cicilan_2_desc": {
+                        "label": "Tahap 2: Deskripsi",
+                        "type": "textarea",
+                        "default": "Dibayarkan pada pertengahan semester ganjil (bulan September/Oktober) melalui Virtual Account santri tanpa bunga atau denda."
+                    },
+                    "biaya_cicilan_2_batas": {
+                        "label": "Tahap 2: Batas Waktu",
+                        "type": "text",
+                        "default": "Batas: Pertengahan Semester Ganjil"
+                    },
+                    "biaya_cicilan_3_judul": {
+                        "label": "Tahap 3: Judul",
+                        "type": "text",
+                        "default": "Tahap Ketiga (25%)"
+                    },
+                    "biaya_cicilan_3_badge": {
+                        "label": "Tahap 3: Badge Waktu",
+                        "type": "text",
+                        "default": "Bulan ke-6 Pembelajaran"
+                    },
+                    "biaya_cicilan_3_desc": {
+                        "label": "Tahap 3: Deskripsi",
+                        "type": "textarea",
+                        "default": "Pelunasan sisa uang pangkal sebelum pelaksanaan Asesmen Akhir Semester Genap. Santri menerima kwitansi pelunasan sah dari yayasan."
+                    },
+                    "biaya_cicilan_3_batas": {
+                        "label": "Tahap 3: Batas Waktu",
+                        "type": "text",
+                        "default": "Batas: Awal Semester Genap (Januari)"
+                    }
+                }
+            },
+            "rekening": {
+                "title": "💳 Rekening Bank Pembayaran Resmi",
+                "desc": "Data rekening yayasan untuk transfer infaq dan SPP santri.",
+                "fields": {
+                    "bank_nama": {
+                        "label": "Nama Bank",
+                        "type": "text",
+                        "desc": "Contoh: Bank Syariah Indonesia (BSI)",
+                        "default": "Bank Syariah Indonesia (BSI)"
+                    },
+                    "bank_rekening": {
+                        "label": "Nomor Rekening",
+                        "type": "text",
+                        "desc": "Contoh: 7182930495",
+                        "default": "7182930495"
+                    },
+                    "bank_atas_nama": {
+                        "label": "Atas Nama Rekening",
+                        "type": "text",
+                        "desc": "Contoh: YAYASAN PONDOK PESANTREN DARUL HIKMAH",
+                        "default": "YAYASAN PONDOK PESANTREN DARUL HIKMAH"
+                    },
+                    "bank_instruksi": {
+                        "label": "Instruksi Berita Transfer",
+                        "type": "textarea",
+                        "desc": "Petunjuk keterangan berita transfer",
+                        "default": "Harap cantumkan Nama Santri dan Jenjang pada berita transfer, lalu kirim bukti via konfirmasi WhatsApp panitia."
+                    }
+                }
+            },
+            "beasiswa": {
+                "title": "🎓 Tiga Jalur Program Beasiswa",
+                "desc": "Informasi beasiswa tahfidz, prestasi, dan peduli yatim/dhuafa.",
+                "fields": {
+                    "beasiswa_tahfidz_judul": {
+                        "label": "Beasiswa 1: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Beasiswa Khusus Penghafal Al-Qur'an"
+                    },
+                    "beasiswa_tahfidz_desc": {
+                        "label": "Beasiswa 1: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Keringanan uang gedung hingga 100% bagi santri yang hafal minimal 5 juz mutqin saat mendaftar."
+                    },
+                    "beasiswa_prestasi_judul": {
+                        "label": "Beasiswa 2: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Beasiswa Prestasi Sains & Seni"
+                    },
+                    "beasiswa_prestasi_desc": {
+                        "label": "Beasiswa 2: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Potongan biaya SPP pendidikan bagi santri juara olimpiade sains, KSM, MTQ, atau olahraga tingkat kabupaten/provinsi."
+                    },
+                    "beasiswa_yatim_judul": {
+                        "label": "Beasiswa 3: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Beasiswa Peduli Dhuafa & Yatim"
+                    },
+                    "beasiswa_yatim_desc": {
+                        "label": "Beasiswa 3: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Bantuan pendidikan penuh dari Unit Pengumpul Zakat (UPZ) bagi santri yatim dan keluarga kurang mampu."
+                    },
+                    "beasiswa_saudara_judul": {
+                        "label": "Beasiswa 4: Judul Diskon Saudara",
+                        "type": "text",
+                        "default": "Diskon Saudara Kandung"
+                    },
+                    "beasiswa_saudara_desc": {
+                        "label": "Beasiswa 4: Deskripsi Diskon",
+                        "type": "textarea",
+                        "default": "Keluarga yang mendaftarkan 2 atau lebih putra-putrinya secara bersamaan mendapatkan potongan 15% dari Uang Pangkal untuk santri kedua dan seterusnya."
+                    },
+                    "beasiswa_saudara_diskon": {
+                        "label": "Beasiswa 4: Besaran Diskon",
+                        "type": "text",
+                        "default": "Diskon Infaq 15%"
+                    }
+                }
+            },
+            "faq_biaya": {
+                "title": "❓ FAQ Seputar Biaya Pendidikan",
+                "desc": "Tanya jawab populer mengenai biaya dan pembayaran di pesantren.",
+                "fields": {
+                    "biaya_faq_1_tanya": {
+                        "label": "FAQ 1: Pertanyaan",
+                        "type": "text",
+                        "default": "Apakah ada biaya tambahan lain di luar yang tercantum di atas?"
+                    },
+                    "biaya_faq_1_jawab": {
+                        "label": "FAQ 1: Jawaban",
+                        "type": "textarea",
+                        "default": "Tidak ada. Pondok Pesantren Darul Hikmah Kyai Abdan menerapkan prinsip transparansi penuh. Biaya yang tercantum sudah meliputi seragam, kitab kurikulum, ujian semester, asrama santri, makan 3 kali sehari, dan layanan kesehatan klinik. Biaya di luar paket hanyalah uang saku santri pribadi dan laundry mandiri."
+                    },
+                    "biaya_faq_2_tanya": {
+                        "label": "FAQ 2: Pertanyaan",
+                        "type": "text",
+                        "default": "Bagaimana mekanisme pengajuan cicilan Uang Pangkal?"
+                    },
+                    "biaya_faq_2_jawab": {
+                        "label": "FAQ 2: Jawaban",
+                        "type": "textarea",
+                        "default": "Wali santri cukup mengisi form komitmen pembayaran cicilan saat proses daftar ulang. Cicilan akan dijadwalkan secara otomatis ke dalam Virtual Account SIAKAD santri tanpa bunga dan denda."
+                    },
+                    "biaya_faq_3_tanya": {
+                        "label": "FAQ 3: Pertanyaan",
+                        "type": "text",
+                        "default": "Apa saja metode pembayaran yang didukung?"
+                    },
+                    "biaya_faq_3_jawab": {
+                        "label": "FAQ 3: Jawaban",
+                        "type": "textarea",
+                        "default": "Kami menyediakan pembayaran modern menggunakan Virtual Account (VA) Bank Syariah Indonesia (BSI), Bank BRI, dan Bank Mandiri. Wali santri dapat membayar via Mobile Banking, ATM, Internet Banking, atau setor tunai di kantor bendahara pesantren."
+                    },
+                    "biaya_faq_4_tanya": {
+                        "label": "FAQ 4: Pertanyaan",
+                        "type": "text",
+                        "default": "Bagaimana cara mengajukan beasiswa Tahfidz atau Dhuafa?"
+                    },
+                    "biaya_faq_4_jawab": {
+                        "label": "FAQ 4: Jawaban",
+                        "type": "textarea",
+                        "default": "Saat mengisi formulir PPDB online di website ini, centang opsi 'Mengajukan Beasiswa' dan unggah dokumen pendukung (syahadah tahfidz, piagam juara, atau SKTM dari kelurahan). Panitia seleksi beasiswa akan mengundang calon santri untuk uji tahfidz / verifikasi faktual."
+                    }
+                }
+            }
+        }
+    },
+    "pengaturan-galeri": {
+        "title": "Pengaturan Halaman Galeri & Dokumentasi",
+        "icon": "dashicons-format-gallery",
+        "sections": {
+            "hero": {
+                "title": "🌟 Header Galeri",
+                "desc": "Teks judul dan banner pada halaman Galeri.",
+                "fields": {
+                    "galeri_hero_badge": {
+                        "label": "Badge Header",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Dokumentasi Visual & Kegiatan Santri"
+                    },
+                    "galeri_hero_judul": {
+                        "label": "Judul Header",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Galeri Aktivitas, Fasilitas & <span class=\"text-gradient-gold\">Suasana Pondok</span>"
+                    },
+                    "galeri_hero_desc": {
+                        "label": "Deskripsi Header",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Menyaksikan potret nyata keseharian santri dalam menuntut ilmu, beribadah, dan berprestasi di Darul Hikmah."
+                    }
+                }
+            },
+            "galeri_batch_1": {
+                "title": "📸 Item Galeri Foto 1 - 4",
+                "desc": "Kelola foto, judul, kategori, dan deskripsi item dokumentasi ke-1 sampai ke-4.",
+                "fields": {
+                    "galeri_1_judul": {
+                        "label": "Foto 1: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-1",
+                        "default": "Dokumentasi Kegiatan Santri 1"
+                    },
+                    "galeri_1_kategori": {
+                        "label": "Foto 1: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "pesantren"
+                    },
+                    "galeri_1_badge_label": {
+                        "label": "Foto 1: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Asrama & Diniyah"
+                    },
+                    "galeri_1_img": {
+                        "label": "Foto 1: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_1_lokasi": {
+                        "label": "Foto 1: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_1_desc": {
+                        "label": "Foto 1: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    },
+                    "galeri_2_judul": {
+                        "label": "Foto 2: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-2",
+                        "default": "Dokumentasi Kegiatan Santri 2"
+                    },
+                    "galeri_2_kategori": {
+                        "label": "Foto 2: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "formal"
+                    },
+                    "galeri_2_badge_label": {
+                        "label": "Foto 2: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Pendidikan Formal"
+                    },
+                    "galeri_2_img": {
+                        "label": "Foto 2: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_2_lokasi": {
+                        "label": "Foto 2: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_2_desc": {
+                        "label": "Foto 2: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    },
+                    "galeri_3_judul": {
+                        "label": "Foto 3: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-3",
+                        "default": "Dokumentasi Kegiatan Santri 3"
+                    },
+                    "galeri_3_kategori": {
+                        "label": "Foto 3: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "prestasi"
+                    },
+                    "galeri_3_badge_label": {
+                        "label": "Foto 3: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Prestasi Santri"
+                    },
+                    "galeri_3_img": {
+                        "label": "Foto 3: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_3_lokasi": {
+                        "label": "Foto 3: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_3_desc": {
+                        "label": "Foto 3: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    },
+                    "galeri_4_judul": {
+                        "label": "Foto 4: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-4",
+                        "default": "Dokumentasi Kegiatan Santri 4"
+                    },
+                    "galeri_4_kategori": {
+                        "label": "Foto 4: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "kegiatan"
+                    },
+                    "galeri_4_badge_label": {
+                        "label": "Foto 4: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Ekstrakurikuler"
+                    },
+                    "galeri_4_img": {
+                        "label": "Foto 4: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_4_lokasi": {
+                        "label": "Foto 4: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_4_desc": {
+                        "label": "Foto 4: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    }
+                }
+            },
+            "galeri_batch_2": {
+                "title": "📸 Item Galeri Foto 5 - 8",
+                "desc": "Kelola foto, judul, kategori, dan deskripsi item dokumentasi ke-5 sampai ke-8.",
+                "fields": {
+                    "galeri_5_judul": {
+                        "label": "Foto 5: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-5",
+                        "default": "Dokumentasi Kegiatan Santri 5"
+                    },
+                    "galeri_5_kategori": {
+                        "label": "Foto 5: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "pesantren"
+                    },
+                    "galeri_5_badge_label": {
+                        "label": "Foto 5: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Asrama & Diniyah"
+                    },
+                    "galeri_5_img": {
+                        "label": "Foto 5: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_5_lokasi": {
+                        "label": "Foto 5: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_5_desc": {
+                        "label": "Foto 5: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    },
+                    "galeri_6_judul": {
+                        "label": "Foto 6: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-6",
+                        "default": "Dokumentasi Kegiatan Santri 6"
+                    },
+                    "galeri_6_kategori": {
+                        "label": "Foto 6: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "formal"
+                    },
+                    "galeri_6_badge_label": {
+                        "label": "Foto 6: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Pendidikan Formal"
+                    },
+                    "galeri_6_img": {
+                        "label": "Foto 6: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_6_lokasi": {
+                        "label": "Foto 6: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_6_desc": {
+                        "label": "Foto 6: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    },
+                    "galeri_7_judul": {
+                        "label": "Foto 7: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-7",
+                        "default": "Dokumentasi Kegiatan Santri 7"
+                    },
+                    "galeri_7_kategori": {
+                        "label": "Foto 7: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "prestasi"
+                    },
+                    "galeri_7_badge_label": {
+                        "label": "Foto 7: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Prestasi Santri"
+                    },
+                    "galeri_7_img": {
+                        "label": "Foto 7: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_7_lokasi": {
+                        "label": "Foto 7: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_7_desc": {
+                        "label": "Foto 7: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    },
+                    "galeri_8_judul": {
+                        "label": "Foto 8: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-8",
+                        "default": "Dokumentasi Kegiatan Santri 8"
+                    },
+                    "galeri_8_kategori": {
+                        "label": "Foto 8: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "kegiatan"
+                    },
+                    "galeri_8_badge_label": {
+                        "label": "Foto 8: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Ekstrakurikuler"
+                    },
+                    "galeri_8_img": {
+                        "label": "Foto 8: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_8_lokasi": {
+                        "label": "Foto 8: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_8_desc": {
+                        "label": "Foto 8: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    }
+                }
+            },
+            "galeri_batch_3": {
+                "title": "📸 Item Galeri Foto 9 - 12",
+                "desc": "Kelola foto, judul, kategori, dan deskripsi item dokumentasi ke-9 sampai ke-12.",
+                "fields": {
+                    "galeri_9_judul": {
+                        "label": "Foto 9: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-9",
+                        "default": "Dokumentasi Kegiatan Santri 9"
+                    },
+                    "galeri_9_kategori": {
+                        "label": "Foto 9: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "pesantren"
+                    },
+                    "galeri_9_badge_label": {
+                        "label": "Foto 9: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Asrama & Diniyah"
+                    },
+                    "galeri_9_img": {
+                        "label": "Foto 9: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_9_lokasi": {
+                        "label": "Foto 9: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_9_desc": {
+                        "label": "Foto 9: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    },
+                    "galeri_10_judul": {
+                        "label": "Foto 10: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-10",
+                        "default": "Dokumentasi Kegiatan Santri 10"
+                    },
+                    "galeri_10_kategori": {
+                        "label": "Foto 10: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "formal"
+                    },
+                    "galeri_10_badge_label": {
+                        "label": "Foto 10: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Pendidikan Formal"
+                    },
+                    "galeri_10_img": {
+                        "label": "Foto 10: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_10_lokasi": {
+                        "label": "Foto 10: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_10_desc": {
+                        "label": "Foto 10: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    },
+                    "galeri_11_judul": {
+                        "label": "Foto 11: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-11",
+                        "default": "Dokumentasi Kegiatan Santri 11"
+                    },
+                    "galeri_11_kategori": {
+                        "label": "Foto 11: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "prestasi"
+                    },
+                    "galeri_11_badge_label": {
+                        "label": "Foto 11: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Prestasi Santri"
+                    },
+                    "galeri_11_img": {
+                        "label": "Foto 11: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_11_lokasi": {
+                        "label": "Foto 11: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_11_desc": {
+                        "label": "Foto 11: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    },
+                    "galeri_12_judul": {
+                        "label": "Foto 12: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-12",
+                        "default": "Dokumentasi Kegiatan Santri 12"
+                    },
+                    "galeri_12_kategori": {
+                        "label": "Foto 12: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "kegiatan"
+                    },
+                    "galeri_12_badge_label": {
+                        "label": "Foto 12: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Ekstrakurikuler"
+                    },
+                    "galeri_12_img": {
+                        "label": "Foto 12: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_12_lokasi": {
+                        "label": "Foto 12: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_12_desc": {
+                        "label": "Foto 12: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    }
+                }
+            },
+            "galeri_batch_4": {
+                "title": "📸 Item Galeri Foto 13 - 16",
+                "desc": "Kelola foto, judul, kategori, dan deskripsi item dokumentasi ke-13 sampai ke-16.",
+                "fields": {
+                    "galeri_13_judul": {
+                        "label": "Foto 13: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-13",
+                        "default": "Dokumentasi Kegiatan Santri 13"
+                    },
+                    "galeri_13_kategori": {
+                        "label": "Foto 13: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "pesantren"
+                    },
+                    "galeri_13_badge_label": {
+                        "label": "Foto 13: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Asrama & Diniyah"
+                    },
+                    "galeri_13_img": {
+                        "label": "Foto 13: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_13_lokasi": {
+                        "label": "Foto 13: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_13_desc": {
+                        "label": "Foto 13: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    },
+                    "galeri_14_judul": {
+                        "label": "Foto 14: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-14",
+                        "default": "Dokumentasi Kegiatan Santri 14"
+                    },
+                    "galeri_14_kategori": {
+                        "label": "Foto 14: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "formal"
+                    },
+                    "galeri_14_badge_label": {
+                        "label": "Foto 14: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Pendidikan Formal"
+                    },
+                    "galeri_14_img": {
+                        "label": "Foto 14: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_14_lokasi": {
+                        "label": "Foto 14: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_14_desc": {
+                        "label": "Foto 14: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    },
+                    "galeri_15_judul": {
+                        "label": "Foto 15: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-15",
+                        "default": "Dokumentasi Kegiatan Santri 15"
+                    },
+                    "galeri_15_kategori": {
+                        "label": "Foto 15: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "prestasi"
+                    },
+                    "galeri_15_badge_label": {
+                        "label": "Foto 15: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Prestasi Santri"
+                    },
+                    "galeri_15_img": {
+                        "label": "Foto 15: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_15_lokasi": {
+                        "label": "Foto 15: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_15_desc": {
+                        "label": "Foto 15: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    },
+                    "galeri_16_judul": {
+                        "label": "Foto 16: Judul Dokumentasi",
+                        "type": "text",
+                        "desc": "Judul foto ke-16",
+                        "default": "Dokumentasi Kegiatan Santri 16"
+                    },
+                    "galeri_16_kategori": {
+                        "label": "Foto 16: Kategori (pesantren / formal / prestasi / kegiatan)",
+                        "type": "text",
+                        "desc": "Pilihan: pesantren, formal, prestasi, atau kegiatan",
+                        "default": "kegiatan"
+                    },
+                    "galeri_16_badge_label": {
+                        "label": "Foto 16: Label Kategori Tampil",
+                        "type": "text",
+                        "desc": "Teks badge yang muncul di foto",
+                        "default": "Ekstrakurikuler"
+                    },
+                    "galeri_16_img": {
+                        "label": "Foto 16: Berkas Gambar / Foto",
+                        "type": "image",
+                        "desc": "Unggah file foto dari laptop atau gunakan tautan URL",
+                        "default": "https://images.unsplash.com/photo-1542814881-2292f7eaafc8?auto=format&fit=crop&q=80&w=900"
+                    },
+                    "galeri_16_lokasi": {
+                        "label": "Foto 16: Lokasi Pengambilan",
+                        "type": "text",
+                        "desc": "Lokasi kegiatan",
+                        "default": "Kompleks Pesantren Darul Hikmah"
+                    },
+                    "galeri_16_desc": {
+                        "label": "Foto 16: Keterangan Foto",
+                        "type": "textarea",
+                        "desc": "Penjelasan dokumentasi",
+                        "default": "Kegiatan rutin santri dalam menuntut ilmu dan membina kemandirian karakter."
+                    }
+                }
+            }
+        }
+    },
+    "pengaturan-ppdb": {
+        "title": "Pengaturan Halaman PPDB Online",
+        "icon": "dashicons-clipboard",
+        "sections": {
+            "hero": {
+                "title": "🌟 Header PPDB Online",
+                "desc": "Banner atas pada halaman pendaftaran online.",
+                "fields": {
+                    "ppdb_hero_badge": {
+                        "label": "Badge Header",
+                        "type": "text",
+                        "desc": "",
+                        "default": "PPDB TP 2026/2027 Gelombang 1"
+                    },
+                    "ppdb_hero_judul": {
+                        "label": "Judul Header",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Penerimaan Santri & Peserta Didik <span class=\"text-gradient-gold\">Baru</span>"
+                    },
+                    "ppdb_hero_desc": {
+                        "label": "Deskripsi Header",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Bergabunglah bersama keluarga besar Pondok Pesantren Darul Hikmah Kyai Abdan. Pendaftaran mudah, transparan, dan terintegrasi."
+                    }
+                }
+            },
+            "info_panitia": {
+                "title": "📞 Layanan Panitia PPDB",
+                "desc": "Kontak hotline dan kotak panduan pendaftaran.",
+                "fields": {
+                    "ppdb_wa_nomor": {
+                        "label": "Nomor WhatsApp Panitia",
+                        "type": "text",
+                        "desc": "Format nomor: 6285727221118",
+                        "default": "6285727221118"
+                    },
+                    "ppdb_wa_teks": {
+                        "label": "Teks WhatsApp Default",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Assalamu'alaikum Panitia PPDB, saya butuh bantuan pendaftaran santri baru."
+                    },
+                    "ppdb_call_center": {
+                        "label": "Nomor Call Center Telepon",
+                        "type": "text",
+                        "desc": "",
+                        "default": "+62 857-2722-1118"
+                    },
+                    "ppdb_email": {
+                        "label": "Email Panitia PPDB",
+                        "type": "text",
+                        "desc": "",
+                        "default": "ponpeskyaiabdan@gmail.com"
+                    },
+                    "ppdb_info_box_judul": {
+                        "label": "Kotak Info: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Sistem Satu Pintu"
+                    },
+                    "ppdb_info_box_sub": {
+                        "label": "Kotak Info: Subjudul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "Cepat, Mudah & Transparan"
+                    },
+                    "ppdb_info_box_desc": {
+                        "label": "Kotak Info: Deskripsi",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Isi form online, dapatkan nomor registrasi resmi, dan unggah berkas persyaratan tanpa perlu bolak-balik."
+                    }
+                }
+            },
+            "alur": {
+                "title": "📋 4 Langkah Alur Pendaftaran",
+                "desc": "Tahapan pendaftaran santri dari isi formulir hingga daftar ulang.",
+                "fields": {
+                    "alur_1_judul": {
+                        "label": "Langkah 1: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "1. Isi Form Online"
+                    },
+                    "alur_1_desc": {
+                        "label": "Langkah 1: Keterangan",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Lengkapi biodata santri dan data wali murid secara online pada formulir di bawah ini."
+                    },
+                    "alur_2_judul": {
+                        "label": "Langkah 2: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "2. Konfirmasi & Berkas"
+                    },
+                    "alur_2_desc": {
+                        "label": "Langkah 2: Keterangan",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Konfirmasi via WhatsApp panitia serta lengkapi berkas foto KK dan Akta Kelahiran."
+                    },
+                    "alur_3_judul": {
+                        "label": "Langkah 3: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "3. Uji & Wawancara"
+                    },
+                    "alur_3_desc": {
+                        "label": "Langkah 3: Keterangan",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Ikuti tes pemetaan membaca Al-Qur'an dan wawancara peminatan bersama panitia."
+                    },
+                    "alur_4_judul": {
+                        "label": "Langkah 4: Judul",
+                        "type": "text",
+                        "desc": "",
+                        "default": "4. Daftar Ulang"
+                    },
+                    "alur_4_desc": {
+                        "label": "Langkah 4: Keterangan",
+                        "type": "textarea",
+                        "desc": "",
+                        "default": "Dapatkan pengumuman hasil seleksi dan lakukan registrasi ulang asrama."
+                    }
+                }
+            },
+            "persyaratan_ppdb": {
+                "title": "📋 Syarat Berkas & Jalur Pendaftaran PPDB",
+                "desc": "Atur dokumen persyaratan dan rincian jalur masuk.",
+                "fields": {
+                    "ppdb_syarat_judul": {
+                        "label": "Judul Kartu Syarat Berkas",
+                        "type": "text",
+                        "default": "Syarat Berkas Pendaftaran"
+                    },
+                    "ppdb_jalur_1_judul": {
+                        "label": "Jalur 1: Judul",
+                        "type": "text",
+                        "default": "1. Jalur Reguler"
+                    },
+                    "ppdb_jalur_1_desc": {
+                        "label": "Jalur 1: Deskripsi",
+                        "type": "textarea",
+                        "default": "Pendaftaran umum dengan tes potensi akademik & baca Al-Qur'an."
+                    },
+                    "ppdb_jalur_2_judul": {
+                        "label": "Jalur 2: Judul",
+                        "type": "text",
+                        "default": "2. Jalur Prestasi"
+                    },
+                    "ppdb_jalur_2_desc": {
+                        "label": "Jalur 2: Deskripsi",
+                        "type": "textarea",
+                        "default": "Bebas tes bagi pemegang piagam juara OSN, KSM, MTQ, atau Olahraga min. tingkat Kabupaten."
+                    },
+                    "ppdb_jalur_3_judul": {
+                        "label": "Jalur 3: Judul",
+                        "type": "text",
+                        "default": "3. Jalur Beasiswa Tahfidz"
+                    },
+                    "ppdb_jalur_3_desc": {
+                        "label": "Jalur 3: Deskripsi",
+                        "type": "textarea",
+                        "default": "Potongan biaya bagi hafidz/hafidzah minimal 3 Juz mutqin."
+                    },
+                    "ppdb_jalur_4_judul": {
+                        "label": "Jalur 4: Judul",
+                        "type": "text",
+                        "default": "4. Jalur Afirmasi Yatim & Dhuafa"
+                    },
+                    "ppdb_jalur_4_desc": {
+                        "label": "Jalur 4: Deskripsi",
+                        "type": "textarea",
+                        "default": "Subsidi penuh dari LAZIS Darul Hikmah bagi santri yatim berprestasi."
+                    }
+                }
+            }
+        }
+    },
+    "pengaturan-berita": {
+        "title": "Pengaturan Halaman Warta & Publikasi Berita",
+        "icon": "dashicons-admin-post",
+        "sections": {
+            "hero": {
+                "title": "🌟 Header Halaman Kabar & Warta",
+                "desc": "Atur teks header utama di halaman publikasi warta pesantren.",
+                "fields": {
+                    "berita_hero_badge": {
+                        "label": "Badge Header",
+                        "type": "text",
+                        "default": "Jendela Informasi Pesantren"
+                    },
+                    "berita_hero_judul": {
+                        "label": "Judul Utama Warta",
+                        "type": "textarea",
+                        "default": "Kabar Terkini & Warta <span class=\"text-gradient-gold\">Pesantren</span>"
+                    },
+                    "berita_hero_desc": {
+                        "label": "Deskripsi Warta",
+                        "type": "textarea",
+                        "default": "Rilis liputan resmi seputar kegiatan keagamaan, denyut santri di asrama, pengumuman akademik, dan torehan prestasi generasi Darul Hikmah Kyai Abdan."
+                    },
+                    "berita_info_box_judul": {
+                        "label": "Info Box: Judul",
+                        "type": "text",
+                        "default": "Portal Resmi Media"
+                    },
+                    "berita_info_box_desc": {
+                        "label": "Info Box: Keterangan",
+                        "type": "text",
+                        "default": "Dikelola langsung oleh Biro Humas & Infokom"
+                    }
+                }
+            }
+        }
+    }
+}

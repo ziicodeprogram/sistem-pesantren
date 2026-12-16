@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "functions": {
+    "api/*.php": {
+      "runtime": "vercel-php@0.9.0",
+      "includeFiles": "{common,frontend,backend,vendor}/**"
+    }
+  },
+  "routes": [
+    { "src": "/backend/(css|js|images|assets|uploads)/(.*)", "dest": "/backend/web/$1/$2" },
+    { "src": "/backend(/.*)?", "dest": "/api/backend.php" },
+    { "src": "/(css|js|images|assets|uploads)/(.*)", "dest": "/frontend/web/$1/$2" },
+    { "src": "/favicon.ico", "dest": "/favicon.ico" },
+    { "src": "/(.*)", "dest": "/api/frontend.php" }
+  ]
+}
